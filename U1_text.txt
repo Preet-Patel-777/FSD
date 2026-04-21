@@ -1,0 +1,480 @@
+Introduction to Software 
+Development Process
+COURSE: DI02016021 Fundamentals of Software Development
+SEM: II (Diploma Information Technology )
+Prepared By: C A Gajjar, Lecturer, Information Technology Department
+DrS & S SGhandhy College of Engineering & Technology, Surat
+
+Software Definition
+As per Roger S. Pressman* Software is:
+▪
+Instructions
+computer programs that when executed provide desired features, 
+function, and performance
+▪
+Data
+ structures
+that enable the programs to adequately manipulate information 
+▪
+Documents
+descriptive information in both hard copy and virtual forms that 
+describes the operation and use of the programs. e.g. User manual, 
+device manual
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 2* Roger S Pressman is a world’s renowned author of Software engineering book 
+
+IEEE Definition of software
+▪Software is a “Collection of computer programs, procedures, rules, 
+associated documents and concerned data with the operation of data 
+processing system.”
+▪It also includes representations of pictures, video and audio information. 
+It refers to the programs, data and instructions that are used to operate a 
+computer or other electronic device. It tells a computer what to do, how 
+to do it and in what order.
+▪Software is created through the process of software development, which 
+involves writing, testing and maintaining computer programs. Software 
+can be developed using different programming languages such as Java, 
+Python, C++ and others. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 3
+
+Software characteristics 
+1.Software is developed or engineered ; it is not manufactured in 
+the classical sense.
+2.Software doesn’t “wear out.” However, it deteriorates due to 
+change.
+3.Software is custom built
+Although the industry is moving toward component -based 
+construction, most software continues to be custom built.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 4
+
+Software characteristics 
+1.Software is developed or engineered ; it is not manufactured in the 
+classical sense.
+▪Once a product is manufactured, it is not easy to modify or change it. 
+While in case of software we can easily change or modify it for later use. 
+Even making multiple copies of software is a very easy task rather it is 
+more tough in case of hardware. Once developed, the cost of copying 
+software is almost zero.
+▪In hardware, costing is due to assembly of raw material and other 
+processing expenses while in s/w dev, no assembly needed like hardware. 
+Hence, software is not manufactured as it is developed or engineered.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 5
+
+Software characteristics 
+2.Software doesn’t “wear out.” However, it deteriorates due to change.
+▪The relationship, often called the “bathtub curve,” indicates that 
+hardware exhibits relatively high failure rates early in its life; defects are 
+corrected and the failure rate drops to a steady -state level (hopefully, 
+quite low) for some period of time.
+▪As time passes, the failure rate rises again as hardware components 
+suffer from the cumulative effects of dust, vibration, abuse, temperature 
+extremes, and many other environmental maladies. Stated simply, the 
+hardware begins to wear out.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 6
+
+Software characteristics 
+▪Software is not highly affected by environmental effects. The “idealized 
+curve” shows software failure.
+▪In the early stage, due to many errors, s/w could have high failure. But it 
+becomes reliable as time passes instead of wearing out. Once software is 
+made it has a longer life span that we can see in idealized curve.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 7▪In actual curve, we see that s/w may have 
+increased failure rate as it may become old 
+as and when new development environment 
+changes. Spike in the cure is due to chance 
+of maintenance & side effects.
+▪Software may be retired due to new 
+requirements and new expectations etc.
+▪So, s/w doesn ’t wear out but deteriorates.
+
+Software characteristics 
+3.Software is flexible for custom built.
+▪A software can be developed to do anything. Any kind of change needed 
+in software can be done easily.
+▪A software can be built on user requirements basis or custom built. Even 
+the developed software can also be changed as per the user demands.
+▪We can say that software is very flexible for custom built compare to 
+hardware.
+▪Hence, industries are moving toward component based assembly and 
+software continues to be custom built.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 8
+
+Software characteristics 
+▪If we assemble hardware, we need every part and component from 
+different vendors and then final product can be produced.
+▪In case of software, every project is a new project and we have start from 
+scratch and design every unit of software product. Huge amount of efforts 
+required to develop a software system. So, building a standard code is 
+very useful for making new projects. These are reusable codes/design.
+▪We can reuse codes, modules or any logical components in any other 
+related software projects.
+▪Generally, GUI software is built using reusable components.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 9
+
+Software application domains
+1.System software: OS, compilers, editors
+2.Application software: MS Office
+3.Engineering/Scientific software: CAD
+4.Embedded software: In traffic control, home appliances
+5.Web applications: Email, Online banking
+6.Product Line software: Inventory control
+7.Artificial Intelligence software: Amazon Alexa, Chatbots
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 10
+
+Characteristics of Web -based application
+▪Network intensiveness: A WebApp resides on a network and must serve 
+the needs of a diverse community of clients. The network may enable 
+worldwide access and communication (i.e., the Internet) or more limited 
+access and communication (e.g., a corporate Intranet).
+▪Availability:  Although expectation of 100 percent availability is 
+unreasonable, users of popular WebApps  often demand access on a 
+24/7/365 basis.
+▪Data driven:  The primary function of many WebApps  is to use 
+hypermedia to present text, graphics, audio, and video content to the end 
+user. In addition, WebApps  are commonly used to access information that 
+exists on databases that are not an integral part of the Web -based 
+environment (e.g., e-commerce or financial applications).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 11
+
+Characteristics of Web -based application
+▪Performance: If a WebApp user must wait too long (for access, for server -
+side processing, for client -side formatting and display), he or she may 
+decide to go elsewhere. It should have minimum delay in response.
+▪Unpredictable load: The number of users of the WebApp may vary by 
+orders of magnitude from day to day. One hundred users may show up on 
+Monday; 10,000 may use the system on Thursday..
+▪Concurrency: A large number of users may access the WebApp at one 
+time. In many cases, the patterns of usage among end users will vary 
+greatly.
+▪Content sensitive: The quality and aesthetic nature of content remains an 
+important determinant of the quality of a WebApp.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 12
+
+Characteristics of Web -based application
+▪Security:  In order to protect sensitive content and provide secure modes 
+of data transmission, strong security measures must be implemented 
+throughout the infrastructure that supports a WebApp and within the 
+application itself.
+▪Aesthetics:  An undeniable part of the appeal of a WebApp is its look and 
+feel. When an application has been designed to market or sell products or 
+ideas, aesthetics may have as much to do with success as technical 
+design.
+▪Responsive:  It should be able to respond with any browser or device in 
+proper way.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 13
+
+Software Everywhere
+Software related realities:
+▪Software is embedded in almost every aspect of life. Many users and 
+stakeholders have different expectations, so requirements must be clearly 
+understood before development begins.
+▪Modern software systems are highly complex and often embedded in 
+devices such as consumer electronics, medical equipment, and critical 
+systems. This requires careful system design and coordination among 
+large development teams.
+▪Individuals, businesses, and governments rely heavily on software for 
+daily operations and decision -making.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 14
+
+Software Everywhere
+Software related realities:
+▪Because of system interactions and integration challenges, software 
+design plays a central role in ensuring correct functionality and system 
+stability.
+▪As software usage grows over time, users demand enhancements and 
+changes. Therefore, software must be designed to be easily maintainable 
+and adaptable.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 15
+
+Software Engineering – A layered technology
+▪The IEEE has developed a more comprehensive definition :
+Software Engineering is the application of a systematic, disciplined and 
+quantifiable approach to the development, operation, and maintenance 
+of software.
+▪Software engineering is a layered technology
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 16
+
+
+Software Engineering – A layered technology
+▪The layered approach to software engineering refers to a way to 
+organizing the software development process into distinct layers, each of 
+which addresses a different aspect of software development.
+▪It contains process, methods and tools that enable software product to 
+be built in a timely manner.
+1.
+A Quality Focus Layer:
+▪Software Engineering mainly focuses on quality product.
+▪It checks whether the output meets with its requirement spec or not.
+▪Every organization should maintain its total quality management. (TQM)
+▪This layer supports software engineering.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 17
+
+Software Engineering – A layered technology
+2.
+Process  
+Layer
+▪It is the foundation layer for Software engineering. 
+▪Software process is a set of activities together if ordered and performed 
+properly, the desired result would be produced.
+▪The main objective of this layer is to develop software in time.
+▪It defines the framework activities for effective delivery of software.
+▪This layer can be broken into five sub layers: 
+▪Communication
+▪Planning
+▪Modeling
+▪Construction
+▪deployment
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 18
+
+Software Engineering – A layered technology
+3.
+Method Layer
+▪It provides technical knowledge for developing Software. It describes 
+“how -to”  build software product.
+▪This layer encompass array of tasks that include 
+▪Communication
+▪Requirements analysis
+▪Design modeling
+▪Program construction
+▪Testing
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 19
+
+Software Engineering – A layered technology
+4.
+Tools Layer
+▪It provides support to below layers using automated or semi -automated 
+tools.
+▪Computer -Aided Software Engineering (CASE): When tools are integrated 
+so that information created by one tool can be used by another, a CASE 
+system is established.
+▪Tools are combined and interrelated so that information created by one 
+tool can be used in another.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 20
+
+Software Myths
+▪Software myths are false beliefs or misconceptions about software 
+development that can negatively impact the process and outcomes. They 
+do not have pure evidence.
+▪This myths often raise due to lack of understanding, miscommunication 
+or unrealistic expectations among stakeholders like developers, 
+management and customer.
+▪Three main important types of myths:
+▪Management Myths
+▪Customer Myths
+▪Developer Myths
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 21
+
+1. Management Myths
+▪Myth - 1: “We already have standards and procedures manuals; that is 
+sufficient. ”
+Reality:  Having documentation is not enough. The standards are ignored 
+because they are cumbersome, outdated, or incomplete.
+→Effective software development requires: Skilled personnel, Proper 
+tools, Defined process models, Continuous monitoring
+▪Myth - 2: “If we are behind schedule, adding more programmers will 
+catch us up. ”
+Reality:  Software development is not a mechanistic process like 
+manufacturing. Adding people to a late software project makes it later .
+→New people need to be trained. Adding people also cause more delays 
+due to communication overhead and integration challenges.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 22
+
+1. Management Myths
+▪Myth - 3: “If we outsource the project, the problem is solved.”
+Reality:  If an organization does not understand how to manage and 
+control software projects internally, it will invariably struggle when 
+outsourcing.
+→We cannot outsource the responsibility  for the final product.
+→Outsourcing does not eliminate: Requirement clarification and Quality 
+assurance.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 23
+
+2. Customer Myths
+▪Myth - 1: “A general statement of objectives is sufficient to begin writing 
+programs —we can fill in the details later. ”
+Reality:  A vague problem statement is insufficient . A poor initial 
+definition is the specific cause of major software failure . Ambiguity at the 
+start leads to wasted effort.
+→Unambiguous requirements are developed only through effective and 
+continuous communication between customer and 
+developer(iteratively).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 24
+
+2. Customer Myths
+▪Myth - 2: “Because software is flexible, changes can be easily 
+accommodated at any time. ”
+Reality:  It is true that software is flexible, but the Cost of Change  
+increases exponentially as time passes.
+▪Although software is logically flexible, changes: 
+→It Increase cost exponentially over time, Affect architecture and design, 
+Require regression testing.
+→Early Change : Cheap (erasing a line on a design diagram).
+→Late Change : Expensive (rewriting code, re -testing modules, updating 
+documentation).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 25
+
+3. Developer Myths
+▪Myth - 1: “Once we write the program and get it to work, our job is 
+done.”
+Reality:  Industry data indicates that between 60% and 80%  of all effort 
+expended on software will be expended after  it is delivered to the 
+customer for the first time (Maintenance phase).
+→Development is only one phase; maintenance consumes the majority 
+of lifecycle cost.
+▪Myth - 2: “The only deliverable work product for a successful project is 
+the working program.”
+Reality:  A working program is only one part of a software configuration 
+that includes requirements, design models, test cases, and user 
+documentation. Without these, long -term maintainability of the program 
+suffers .
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 26
+
+3. Developer Myths
+▪Myth - 3: “Until I get the program 'running', I have no way of assessing its 
+quality. ”
+Reality:  This is one of the most dangerous myths. One of the most 
+effective quality assurance mechanisms can be applied before  a single 
+line of code is run: the Technical Review . Peer reviews of design 
+documents can find errors much cheaper than testing.
+▪Myth - 4: “Software engineering practices create too much paperwork 
+and slow us down. ”
+Reality:  Software engineering is not about creating documents. It is 
+about creating a quality product. Better quality leads to reduced rework. 
+And reduced rework results in faster delivery times.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 27
+
+Software Process Framework and Umbrella Activities
+▪A software framework provides a standard way to build and deploy 
+software product. A software process is the set of activities and 
+associated result that produce a software product.
+▪Any standard software process model would primarily consist of two 
+types of activities:
+1.A set of framework activities , which are always applicable to all the 
+projects, regardless of their size or complexity.
+2.Umbrella activities : which are non SDLC activities that are applicable 
+throughout the process and help a software team manage and control 
+progress, quality, change, and risk.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 28
+
+Generic Framework Activities
+▪A generic framework activities is a high -level task that is performed 
+throughout the S/W Dev process. These activities are not specific to any 
+particular methodology or technology rather it represent common 
+practices that are applicable to any S/W Dev Project. The typical 
+Framework activities for all the projects are as under:
+1.Communication
+2.Planning
+3.Modeling
+4.Construction
+5.Deployment
+6.Maintenance
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 29
+
+Generic Framework Activities
+1. Communication
+▪The goal of this activity is to understand the needs and expectations of 
+stakeholders.
+▪The software development starts with the communication between 
+customer and developer. Communication is essential for ensuring that 
+everyone involved in the software development process and be aware of 
+the project ’s goals, progress and issues.
+▪The output of this activity: Clear, well -documented requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 30
+
+Generic Framework Activities
+2. Planning
+▪The goal of this activity is to create a roadmap for the software 
+development process.
+▪The software project plan involves determining the project ’s scope, the 
+technical tasks to be conducted, risks that are likely, the resources 
+required to complete each task, and work schedule to estimate the time.
+▪A detailed software project plan is created during this phase.
+▪The output of this activity: A well -defined software project plan.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 31
+
+Generic Framework Activities
+3. Modeling
+▪The goal of this activity is to create a blueprint of the system.
+▪Modeling  involves creating models of the software system, which helps to 
+clarify requirements, design and architecture.
+▪Various modelling techniques such as UML, ERD and DFD(Data Flow 
+Diagrams) are used to create these models.
+▪Output: A design document that provides a complete representation of 
+the software 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 32
+
+Generic Framework Activities
+4. Construction
+▪The goal of this activity is to convert the design into working code.
+▪It is the phase where the actual coding and testing of the software is 
+done.
+▪Coding implements the design details using an appropriate programming 
+language.
+▪Testing is required to uncover errors in the code. Various types of testing 
+such as unit testing, integration testing and acceptance testing are 
+performed in this phase.
+▪Output: Functional software modules or components. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 33
+
+Generic Framework Activities
+5. Deployment
+▪The goal of this activity is to deliver software to the customer who 
+evaluates the delivered product and provides feedback based on the 
+evaluation . 
+▪It includes installation, configuration and setup the software.
+▪If the customer wants some corrections or demands for the additional 
+capabilities, then the change is required for improvement in the quality of 
+the software.
+▪Output: Reliable and bug -free software ready for the use. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 34
+
+Generic Framework Activities
+6. Maintenance
+▪The goal of this activity is to ensure the software remains functional and 
+relevant over time . 
+▪Maintenance is the on going process of fixing bugs, making 
+enhancements and improving the performance of the software system.
+▪Result: software that continues to meet the users’ requirements and 
+maintain high performance.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 35
+
+Umbrella Activities
+▪Software engineering process framework activities are complemented by 
+a number of umbrella activities. In general, umbrella activities are applied 
+throughout a software project and help a software team manage and 
+control progress, quality, change, and risk.
+▪Typical umbrella activities include:
+1.Software project tracking and control
+This activity allows the software team to assess progress against the 
+project plan and take any necessary action to maintain the schedule.
+2.Formal Technical Review (FTR)
+This assesses software engineering work products to uncover and 
+remove errors before they are propagated to the next activity.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 36
+
+Umbrella Activities
+3.Software Quality Assurance (SQA)
+This activity defines and conducts the activities required to ensure 
+quality of  each part of the software being developed with a predefined 
+set of standards.
+4.Software Configuration Management (SCM)
+It manages the effect of changes throughout the software development 
+process.
+5.Work product preparation and production
+It includes the activities required to create work products such as 
+models, documents, logs, forms and lists.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 37
+
+Umbrella Activities
+6.Reusability Management
+It defines criteria for work product reuse (including software components 
+like Libraries, APIs, Frameworks) and establishes mechanisms to achieve 
+reusable components.
+7.Measurement (Estimation)
+This includes all the measurement or estimation of every aspect of the 
+software project like: Line of Code (LOC), time estimation, cost estimation.
+8.Risk Management
+Risk management involves identifying, analyzing and mitigating potential 
+risks that may affect the software project. Effective risk management 
+reduces the probability of project failure.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 38
+

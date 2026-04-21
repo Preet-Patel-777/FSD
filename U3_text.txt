@@ -1,0 +1,540 @@
+Software Requirement 
+Analysis
+COURSE: DI02016021 Fundamentals of Software Development
+SEM: II (Diploma Information Technology )
+Prepared By: C A Gajjar, Lecturer, Information Technology Department
+Dr S & S S Ghandhy College of Engineering & Technology, Surat
+
+Concept of Software requirement
+▪As per IEEE the definition of requirement is  →A condition or 
+capability needed by a user to solve a problem or achieve an 
+objective.
+▪Requirements of a customer play a key role in developing any 
+software product.
+▪The software requirements are description of features and 
+functionalities of the target system.
+▪Requirements convey the expectations of users from the software 
+product.
+▪They are explaining software system should do, how it should 
+behave and what constraints it should satisfy.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 2
+
+Concept of Software requirement
+▪They are essential for communicating the expectations and 
+needs of the stakeholders, as well as for guiding the design, 
+development, testing, and maintenance of the software.
+▪However, defining software requirements is not an easy task, as 
+it involves various challenges and trade -offs.
+▪The task of gathering requirements and analysing  them is 
+performed by a System analyst.
+▪Collecting all the information from the customer and then 
+analyze the collected information to remove all ambiguities 
+( અન િન િતત ા , દ્વિઅ ર્થતા ) and inconsistencies ( પરસ્પર  નિ રોધ ) from cu stomer 
+perception.
+▪It is the discovery phase of the project development.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 3
+
+Requirement Gathering
+▪Requirement gathering is usually the first part of any software product 
+development.
+▪This is the base for the whole development effort.
+▪Requirement gathering is the process of understanding what you are 
+trying to build and why you are building it.
+▪The goal of the requirement gathering activity is → to collect all related 
+information from the customer regarding the product to be developed.
+▪This is done to clearly understand the customer requirements so that 
+incompleteness and inconsistencies are removed.
+▪In this phase, meeting with customers, analysing  market demand and 
+features of the product are mainly focused. So, activity of market 
+research is done (for competitive analysis).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 4
+
+Requirement Gathering
+▪It involves interviewing the end -users and studying the existing 
+documents to collect all possible information.
+▪One of the important dimensions of requirement gathering is stakeholder 
+→ who is the person associated with the project directly or indirectly.
+▪Requirement Gathering Activities
+Some of the important requirement gathering activities are listed and 
+explained below:
+➢Interview with end users or customers
+➢Survey / Questionnaire
+➢Brainstorming
+➢Observation
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 5
+
+Requirement Gathering
+➢Interface analysis
+➢Task analysis
+➢Form analysis
+➢Group discussion
+➢Prototyping
+➢Document analysis ( Analyzing  existing documents)
+➢Use cases and scenarios
+➢Role -play
+➢Reverse engineering
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 6
+
+Requirement Gathering
+Interview with end users or customers:
+▪This technique is most effective among all.
+▪In this method, the system analyst talks to the end user and clients directly and 
+collects all the project -related information.
+▪It is the responsibility of system analyst to extract proper and relevant 
+information about their needs, expectations, and concerns.
+Survey / Questionnaire:
+▪It is another effective method to collect information and requirements within a 
+short time.
+▪The questionnaire is drafted thereafter survey is taken from the stakeholders 
+on a large scale.
+▪This technique is useful for gathering feedback from a diverse set of 
+stakeholders and can be particularly effective in large projects.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 7
+
+Requirement Gathering
+Brainstorming
+▪Brainstorming is a technique used to come up with multiple ideas related to 
+project requirements.
+▪It’s a group creativity technique that serves as a great starting point for your 
+requirements gathering process.
+▪Brainstorming sessions work well in group settings and it is important to take 
+notes on generated ideas.
+▪After the brainstorming session has ended, you will take time to analyze the 
+ideas in more detail, focusing on the good ones.
+Observation
+▪Under the observation method, the responsible person observes the team in 
+working environment and gets ideas about the software and subsequently 
+documents the observation.
+▪Seeing users in their natural environment and observing how they use a 
+product, or what difficulties they might face allows you to identify precisely 
+what the users need.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 8
+
+Requirement Gathering
+Interface  analysis
+▪Interface analysis is a technique that helps you to understand how your 
+system works.
+▪In this case, interface doesn ’t only refer to UI. Instead, it refers to all 
+interactions between your system and anything else that interacts with it.
+▪By conducting interface analysis, you can discover unexpected 
+requirements that no single stakeholder would otherwise be aware of.
+Task analysis
+▪Task analysis is the process of understanding the user ’s task thoroughly 
+enough to help design a computer system that will effectively support 
+users in doing the task.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 9
+
+Requirement Gathering
+Form analysis
+▪Form analysis is an important and effective requirement gathering activity 
+that is undertaken by the analyst when the project involves automating 
+an existing manual system.
+Group  discussion
+▪This technique is used in requirement gathering to get as many ideas as 
+possible from a group of people.
+▪This is a kind of collaborative meeting where stakeholders come together 
+to share ideas, expectations, and feedback about the project 
+requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 10
+
+Requirement Gathering
+Prototyping
+▪Prototyping is a relatively modern technique for gathering requirements.
+▪Basically, it’s a mock -up of the final product that you can experiment 
+with.
+▪In this approach, you gather preliminary requirements that you use to 
+build an initial version of the solution — a prototype. You show this to the 
+client, who then gives you additional requirements if needed. You change 
+the application and cycle around with the client again.
+▪This repetitive process continues until user satisfaction.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 11
+
+Requirement Gathering
+Document analysis (Analyzing existing documents)
+▪Document analysis is the process of defining requirements by analyzing existing 
+documentation and identifying relevant information.
+▪This helps the system analyst to understand the project or system in the 
+current situation.
+▪This will help the analyst to formulate questions for interviews or 
+questionnaires to ask stakeholders, in order to gain additional requirements.
+Use cases and scenarios
+▪Developing use cases and scenarios to describe how the system will be used in 
+different situations.
+▪This technique helps in understanding the interactions between users and the 
+system, making it easier to identify and document functional requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 12
+
+Requirement Gathering
+Role -play
+▪In a role -play session, different people take the roles of the different user 
+types.
+▪Having the various roles interact with one another helps examine 
+individual system requirements from different perspectives and generates 
+discussions and new ideas.
+Reverse engineering
+▪Reverse engineering is helpful for situations lacking documentation of an 
+existing system where you cannot perform document analysis.
+▪We can use reverse engineering to identify what a software system or 
+platform does.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 13
+
+Requirement Analysis
+▪The goal of the requirement analysis activity is → to clearly understand 
+the exact requirements of the customers. 
+▪IEEE defines requirement analysis as:
+(1) the process of studying user needs and
+(2) the process of studying and refining system hardware or software 
+         requirements. 
+▪Requirement analysis helps to understand, interpret, classify, and 
+organize the software requirements in order to assess the feasibility, 
+completeness, and consistency of the requirements. 
+▪Generally, it is used to identify possible solutions to problems, and clarify 
+details of opportunities. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 14
+
+Requirement Analysis
+▪Requirement analysis involves:
+✓Eliciting requirements  (requirements િે છુટી પાડિી ):
+requirements are elicited by communicating with customers and finding 
+their exact needs.
+✓Analyzing requirements  ( છુટી પ ડ ે લ ી requirements ન  ું analysis ક ર વ  ું):
+requirements are then analyzed to make them complete, clear and 
+unambiguous.
+✓Requirements recording or storing  ( બધી  જરૂરી  requirements િે record 
+કરિી ):
+all the requirements are recorded in form of use cases, process 
+specifications, natural language documents, etc.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 15
+
+Requirement Analysis
+System analyst should solve some of the following questions:
+▪What is the problem?
+▪What are the inputs and outputs?
+▪What is important to solve?
+▪What are the complexities?
+▪What are the solutions?
+▪Change in the environment or technical aspects may affect the 
+requirement analysis process.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 16
+
+Requirement Analysis
+▪System analyst identifies and resolves various requirements problems.
+▪For that, analyst has to identify and eliminate the problems of anomalies, 
+inconsistencies and incompleteness. Anomaly is the ambiguity in the 
+requirement, Inconsistency contradicts the requirements, and 
+Incompleteness may overlook some requirements.
+▪Analyst detects above problems by discussing with end -users.
+▪Requirement analysis is necessary to develop the system that meets all 
+the requirements of the end -user.
+▪Finally, make sure that requirements should be specific, measurable, 
+timely, achievable and realistic.
+▪Output of this activity is → SRS (Software Requirements Specification).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 17
+
+SRS (Software Requirement Specification)
+▪SRS is the output of requirement gathering and analysis activity.
+▪SRS is a document created by system analyst after the requirements are 
+collected from various sources.
+▪SRS is a detailed description of the software that is to be developed. It 
+describes the complete behavior the system.
+▪SRS describes 'what' the proposed system should do without describing 
+'how' the software will do.
+▪It is working as a reference document to the developer.
+▪It provides guideline for project development, so minimizes the time and 
+efforts for software development.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 18
+
+SRS (Software Requirement Specification)
+▪SRS is actually a contract between developer and end user. That helps to 
+dissolve the disagreement.
+▪The SRS translates the ideas of the customers (input) into the formal 
+documents (output).
+▪The SRS document is known as black -box specification, because:
+▪In SRS, internal details of the system are not known (as SRS doesn't 
+specify how the system will work).
+▪Only its visible external (i.e. input/output) behavior is documented.
+▪SRS documents serve as contract between customer and developer, so it 
+should be carefully written. (Sometimes SRS is also written by the 
+customers also).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 19
+
+Features of SRS (Importance)
+▪SRS provides foundation for the entire software development 
+lifecycle.
+▪It enhances communication between customer and developer 
+because user requirements are expressed in natural language.
+▪Developers can get the idea what exactly the customer wants.
+▪It enables project planning and helps in verification and 
+validation process.
+▪Format of forms and rough screen prints can also be 
+represented in SRS.
+▪High quality SRS reduces the development cost and time efforts.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 20
+
+Features of SRS (Importance)
+▪Speed up the testing and validation process.
+▪As it is working as an agreement between user and developer, 
+we can get the partial satisfaction of the end user for the final 
+product.
+▪It serves as a reference for creating test cases and validating that 
+the software meets specified requirements.
+▪SRS is also useful during the maintenance phase.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 21
+
+Users of SRS
+The list of users along with their role is explained below:
+▪Customers and clients:  for understanding what they are expected to get.
+▪Project managers:  to estimate and plan the project to deliver the system.
+▪Software developers: to understand functional and non -functional 
+requirements, they use it as a blue print for coding and implementation.
+▪Testers:  to prepare for testing activities. They develop test cases and 
+testing strategies based on the requirements written in the SRS.
+▪UI/UX designers: to understand user requirements and design proper 
+interfaces.
+▪Operation & Maintenance teams:  to understand system constraints and 
+maintenance requirements. Use it to troubleshoot issues post 
+deployment.
+▪Trainers:  to prepare training material for training the end users.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 22
+
+Characteristics of GOOD SRS
+▪Concise (To the point)
+→SRS should contain brief and concise information regarding the project; 
+no more detailed description of the system should be there.
+▪Complete
+→It should cover all functional, non -functional, and performance 
+requirements.
+→It also includes constraints, assumptions and definitions.
+▪Consistent
+→An SRS should be consistent through the project development. 
+Requirements do not conflict with one another.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 23
+
+Characteristics of GOOD SRS
+▪Conceptual integrity
+→SRS should clearly provide the concepts of the system, so that can be read 
+easily.
+▪Structured
+→SRS should be well structured to understand and to implement.
+▪Feasible
+→Requirements are realistic and achievable within the project's constraints, 
+such as time, budget, and technology.
+▪Black box view
+→SRS should have black box view means; there should not be much detailing of 
+the project in it (only describe what part, not how).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 24
+
+Characteristics of GOOD SRS
+▪Verifiable
+→It should be verifiable by the clients or the customers for whom the project is 
+being made.
+→Each requirement can be tested or verified through inspection or 
+demonstration.
+→Example: A testable requirement like “The system shall support up to 100 
+simultaneous users.”
+▪Adaptable
+→It should be adaptable in both sides from the clients as well as from the 
+developers.
+▪Maintainable
+→SRS should be maintainable so in future changes can be made easily.
+▪Modifiability
+→The document is structured and formatted to allow easy updates or changes.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 25
+
+Characteristics of GOOD SRS
+▪Portable
+→It should be portable as if we can use the contents of it for the same types of 
+developments.
+▪User -oriented
+→Focuses on the user ’s needs and goals, avoiding technical jargon (સમજવામાાં  
+અઘર ાં ) where unnecessary.
+▪Unambiguous
+→Requirements are clear and precise, avoiding multiple interpretations.
+▪Traceable
+→Each requirement can be traced to its origin (e.g., business needs, stakeholder 
+input).
+→Enables tracking through design, implementation, and testing phases.
+▪Prioritization
+→Clearly distinguishes between essential, desirable, and optional requirements
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 26
+
+Characteristics of GOOD SRS
+▪High -level and low -level
+→The SRS should provide both high -level requirements (such as overall 
+system objectives) and low -level requirements (such as detailed 
+functional requirements).
+▪By keeping these characteristics in mind, developers and stakeholders can 
+ensure that the SRS document is clear, complete, and accurate, which in 
+turn can help to ensure that the final software system meets the needs of 
+the business and its users.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 27
+
+Characteristics of a bad SRS
+▪Over specification
+→When in SRS, we try to address the things ‘how’ the system will do this 
+task. (As SRS focuses on ‘What’ not ‘How’).
+→Over specification restricts the freedom of the designer in arriving at a 
+good design solution.
+▪Forward references
+→Sometimes an SRS refer aspects that are to be referred much later, due 
+to that readability of an SRS is reduced.
+→This type of problems would be difficult to implement.
+▪Wishful thinking
+→Sometimes in SRS, we try to concern the aspects which would be 
+difficult to implement.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 28
+
+Characteristics of a bad SRS
+▪Lack of clarity
+→The SRS may be vague or too technical, making it difficult for team 
+members to understand.
+▪Non-verifiable
+→Requirements cannot be tested or measured.
+▪Unrealistic
+→Requirements are impossible to achieve given the project ’s constraints.
+The SRS documents that contain incompleteness, ambiguity and 
+contradictions are considered as bad SRS documents.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 29
+
+Types of requirements in SRS
+An SRS should clearly document the following two things:
+▪Functional requirements
+▪Non-functional requirements
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 30
+
+Functional requirements of the system
+▪Software requirements are the description of services which software will 
+provide to end users. Functional requirements define the functions of the 
+software and its components.
+▪It forms the core of requirement documents.
+▪Functional requirements are those which are related to the technical 
+functionality of the system.
+▪The functional requirements for a system describe the functionalities or 
+services that the system is expected to provide. They provide how the 
+system should react to particular inputs and how the system should 
+behave in a particular situation.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 31
+
+Functional requirements of the system
+▪Key goal of finding functional requirement is to capture the behavior of 
+software in terms of functions and technology.
+▪It is the list of actual services which a system will provide. It is also the list 
+of services which a user wants from the system.
+▪A function is described as a set of inputs, process and a set of outputs.
+▪Functional requirements may be calculations, data manipulations and 
+processing, technical details or other specific functionalities that define 
+what a system is supposed to do.
+▪Functional requirements of the system are captured in use cases.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 32
+
+Example of Functional Requirements
+Example: operations at ATM
+Functional requirements of ATM system (likely)
+▪Withdraw cash
+▪Deposit cash
+▪Check balance
+▪Print mini statement
+▪Change pin number
+▪Generate PIN
+▪Transfer money etc.
+Note : When you prepare SRS, all the functional requirements must start 
+with a 'verb '.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 33
+
+Example of Functional Requirements
+R1: withdraw cash
+Description : This function first determines the type of operation that user wants to do 
+(i.e. withdraw), then determines the account type and amount that the user has for his 
+transaction. It checks the balance to determine whether the requested amount is 
+available in the account. If yes then it outputs the required cash, else it generates an 
+error message.
+▪R 1.1: enter the card
+Input : ATM card
+Output : user prompted to enter PIN showing the display with various operations
+▪R 1.2: enter PIN
+Input : valid PIN
+Output : showing the display with various operations
+▪R 1.3: select operation type
+Input : select proper option (withdraw amount option)
+Output : user prompted to enter the account type
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 34
+
+Example of Functional Requirements
+▪R 1.4: select account type
+Input : user option (for example: saving account or current account)
+Output : user prompted to enter amount
+▪R 1.5: get required amount
+Input : amount to be withdrawn
+Output : requested cash and printed transaction
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 35
+
+Example of Functional Requirements
+R2: Print mini statement
+Description : this function first determines the type of operation that user 
+wants to do (i.e. mini statement), then determines the account type that 
+the user has for his transaction. Finally, the mini statement (last 5 or 10 
+transactions) printed.
+▪R 2.1: enter the card
+Input:  ATM card
+Output:  user prompted to enter PIN showing the display with various operations
+▪R 2.2: enter the PIN
+Input:  valid PIN
+Output:  showing the display with various operations
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 36
+
+Example of Functional Requirements
+▪R 2.3: select operation type
+Input: select proper option (mini state ment option)
+Output : user prompted to enter the account type
+▪R 2.4: select account type and generate statement
+Input : user option (for example: saving account or current account)
+Output : Mini statement in printed form
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 37
+
+Non-functional requirements of the system
+▪Non -functional requirements are the constraints or restrictions on the 
+design of the system.
+▪Non -functional requirements are requirements that specify criteria that 
+can be used to judge the operation of a system in particular conditions, 
+rather than specific behaviors.
+▪Sometimes these requirements are also called quality attributes.
+▪The non -functional requirements describe the characteristics of the 
+system that can't be expressed functionally.
+▪Key characteristics of non -functional requirements are measurable, 
+realistic, relevant and testable.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 38
+
+Non-functional requirements of the system
+▪Some important non -functional requirements are listed below:
+▪Reliability  (the system shall have 99.9 % uptime)
+▪Usability  (the system shall be easy to operate for all the users)
+▪Performance  (the system shall process 1,000 transactions per second)
+▪Security  (the system shall have protection from unauthorized access)
+▪Portability  (the system shall run on various platform)
+▪Scalability  (the system shall support 1000 users concurrently)
+▪Availability  (The system shall be available 24/7, except during scheduled 
+maintenance.)
+▪Maintainability  (The system shall provide clear documentation for all APIs)
+▪Interoperability  (The system shall integrate with third -party payment gateways 
+like PayPal.)
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 39
+
+Difference
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 40Functional Requirements Non -functional Requirements
+These describe what the system should do. These describe how the system should behave.
+These describe features, functionality and 
+usage of the system.They describe various quality factors, attributes which 
+affect the system's functionality.
+Describe the actions with which the work is 
+concerned.Describe the experience of the user while doing the 
+work.
+Focus on user requirements. Focus on user expectations.
+They are mandatory. They are not mandatory but desirable.
+Characterized by verbs. Characterized by adjectives.
+Directly related to user and business needs. Related to user satisfaction, performance & reliability.
+They can be measured through function tests. They can be measured through experience.
+They can exist without functional requirements. They are dependent on functional requirements.
+Example : The system shall allow the user to log in, 
+the system shall generate the report.Example : The system must be secure at login time,  the 
+report should be accurate and shall have 100% reliability.
+

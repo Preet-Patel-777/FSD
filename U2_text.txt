@@ -1,0 +1,657 @@
+Software Life Cycle Models
+COURSE: DI02016021 Fundamentals of Software Development
+SEM: II (Diploma Information Technology )
+Prepared By: C A Gajjar, Lecturer, Information Technology Department
+DrS & S SGhandhy College of Engineering & Technology, Surat
+
+SDLC
+▪Definition of SDLC is given as “Software Development Life Cycle (SDLC) is a 
+process used by the software industry to design, develop and test high 
+quality software, which meets exact customer’s requirements and 
+completion within time and cost estimation.”
+▪Software Life Cycle is the series of identifiable stages that a software 
+product undergoes during its lifetime.
+▪Software life cycle model (Process model) is a descriptive and diagrammatic 
+representation of the software life cycle.
+▪A life cycle model represents all the activities required to make a software 
+product transit through its life cycle phases. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 2
+
+SDLC stages
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 3Stage Description Activity / Document
+Feasibility Study Evaluate technical and economic viability Feasibility Report
+Requirement Analysis Gather and document requirements SRS Document
+System Design Design system architectureHigh -Level and Low -level design, Design 
+documents
+Implementation Develop software through coding Functional Software Modules
+Testing Verify and validate software Identify and Remove errors
+Maintenance Update and improve softwareCorrective maintenance, Features 
+enhancement
+
+Need of life cycle models
+1.The process models provide systematic guidelines to adopt suitable 
+process for the project development.
+2.It provides effective project planning and management by which 
+managers can monitor progress of the project.
+3.The models are necessary to improve software quality.
+4.It reduces development cost and time by organizing tasks logically.
+5.The documentation of life cycle models enhances the understanding 
+among stakeholders.
+6.The model defines entry and exit criteria for every phase that is useful to 
+chart the progress of the project.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 4
+
+1. Classical Waterfall Model
+▪This model was originally proposed by Royce and extremely popular in 
+1970s and still used across many development projects.
+▪It is the most obvious way to develop the software by team efforts.
+▪It’s a simple theoretical way of developing software. All the other life cycle 
+models are derived from it.
+▪It divides the life cycle into six phases:
+1.Feasibility study
+2.Requirement analysis and specification
+3.Design
+4.Coding and unit testing
+5.Integration and system testing
+6.Maintenance
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 5
+
+1. Classical Waterfall Model
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 6
+0102030405060
+Req. Sp
+Design
+Coding
+Test
+Maintnce
+
+1. Classical Waterfall Model
+▪The phases between feasibility study to system testing are known as 
+development phases.
+▪A software is developed during the development phases and at the 
+completion of it, the software is delivered to the customer.
+▪Among development phases, testing phase consumes the maximum 
+efforts.
+▪Among all the phases of life cycle, maintenance phase consumes 
+maximum efforts. Because the customers start to use the software, 
+changes become necessary on account to bug fixes and feature 
+extensions, causing maintenance works to be undertaken.
+ 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 7
+
+Phase -1 Feasibility study
+▪The main focus of the feasibility study stage is to determine whether the 
+system would be financially and technically feasible to develop.
+▪It includes activities to collect relevant data items to input, processing 
+required, output data required to be produced by the system and various 
+constraints on the development.
+▪These collected data are analyzed for:
+➢Overall understanding of the system
+➢Formulation of the possible solutions
+➢Examine alternate solutions in terms of resource required, cost and time.
+▪The cost/benefit analysis is also performed at this stage to determine 
+which solution is best.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 8
+
+Phase -1 Feasibility study
+▪Mainly there are three types of feasibility analysis:
+1.Technical feasibility: refers to the evaluation of whether the required 
+technology, tools, hardware, and technical expertise are available to 
+develop and implement the proposed software system.
+2.Economical feasibility:  focuses on determining whether the software 
+project is financially viable. It involves comparing the expected benefits 
+of the system with the estimated costs required for development, 
+implementation, operation, and maintenance.
+3.Operational feasibility: evaluates how well the proposed software 
+system will fit within the existing organizational environment and 
+whether it will be accepted and effectively used by its intended users.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 9
+
+Phase -2 Requirement Analysis & Specification
+▪The aim of this phase is to understand the exact requirements of the customer 
+to document them properly. 
+▪It also reduces communication gap between developers and customers.
+▪Two different activities are performed during this phase:
+1.Requirement gathering and analysis
+2.Requirements Specification
+▪
+Requirement gathering
+ : The goal of this activity is to collect all relevant 
+information from the customer regarding the product to be developed.
+▪
+Requirement analysis
+ : Analyze all the gathered requirements to determine exact 
+needs of the customer and to remove incomplete and inconsistent 
+requirements. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 10
+
+Phase -2 Requirement Analysis & Specification
+▪Requirements Specification: 
+➢In this activity, the requirements are systematically organized into a 
+Software Required Specification (SRS) document.
+➢The SRS document normally serves as a contract between developers 
+and customer.
+➢The important components of SRS are : functional, non -functional 
+requirements and the constraints of the system.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 11
+
+Phase -3 Design (System Design) 
+▪The goal of this phase is to transform the requirements specified in the 
+SRS document into a structure that is suitable for implementation in 
+some programming language.
+▪Two main design approaches are used:
+1.Procedure -oriented approach
+2.Object -oriented approach
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 12
+
+Procedure -oriented approach
+▪This approach divided into two parts: 
+(1)Structured analysis (2) Structured design
+▪Structured Analysis: The detailed structure of the problem is examined, 
+identify the processes and data flow among these processes.
+➢DFD (Data Flow Diagram) is used to perform the structure analysis
+▪Structed Design:  The results of structured analysis are transformed into 
+the software design. Two main activities are associated with it:
+➢Architectural design : decomposing the system into modules and build 
+relationship among them.
+➢Detailed design : identified individual modules are design with data structure 
+and algorithms.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 13
+
+Object -oriented approach
+▪In this approach, various objects are identified and the different 
+relationship that exist among them are identified.
+▪This approach provides lower development time and effort
+▪It provides better maintainability of the software.
+▪Several tools and techniques are used in designing like :
+class diagrams, use case diagrams, sequence diagrams, collaboration 
+diagrams, and state diagrams using the Unified Modeling Language 
+(UML).
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 14
+
+Coding and unit testing
+▪The aim of this phase is to translate the software design into source code 
+and perform unit testing module wise.
+▪It is also called the implementation phase because design is implemented 
+into workable solution.
+▪Each component of the design is implemented as a program module and 
+each unit is tested to determine the correct working of the system.
+▪The output of this phase is a set of program modules that have been 
+individually unit tested.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 15
+
+Integration and system testing
+▪Once all the modules are coded and tested individually, integration of 
+different modules is undertaken. The different modules are integrated in 
+planned manner.
+▪This phase is carried out incrementally over a number of steps and during 
+each integration step, the partially integrated system is tested and a set of 
+previously planned modules are added to it.
+▪Finally, when all the modules have been successfully integrated and tested, 
+system testing is carried out.
+▪The goal of this phase is to ensure that the developed system works well to 
+its requirement described in the SRS document. 
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 16
+
+System testing
+▪System testing is carried out on the fully working system. Proper test 
+cases should be selected for successful testing.
+▪It consists of three different kinds of testing activities:
+1.-testing:  it is the system testing performed by the development team.
+2.-testing: it is the system testing performed by a friendly set of 
+customers.
+3.Acceptance testing : it is the system testing performed by the customer 
+after the product delivery which determines whether to accept or reject 
+the delivered product.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 17
+
+Maintenance
+▪Maintenance of software during its operational phase requires more 
+efforts than that required for developing the software itself.
+▪Generally, maintenance is needed due to change in the environment or 
+the changes in requirements of the system. It is required in the following 
+situations:
+1.Corrective maintenance : it is the process of fixing errors or bugs in 
+software. Also, it is carried out to correct errors that were not 
+discovered during the product development phase.
+2.Perfective maintenance : it is carried out to improve the performance of 
+the system. It mainly deals with implementing new or changed 
+customers’ requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 18
+
+Maintenance
+3.Adaptive maintenance : it is usually required for porting the software to 
+work in a new environment. This includes changes in hardware, 
+software, business rules or regulations.
+4.Preventive maintenance  : it is schedule or routine maintenance to keep 
+equipment running as well as prevent downtime and expensive repair 
+cost. It reduces the likelihood of failure.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 19
+
+Advantages of Waterfall Model
+1.It is simple and easy to understand and follow.
+2.It clearly defined stages as each phase has well -defined input and 
+outputs.
+3.It works well for smaller projects where requirements are very well 
+understood and unlikely to change.
+4.As phases are well -defined, the project progress can be easily tracked 
+using milestones and deliverables.
+5.Results can be well documented.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 20
+
+Disadvantages of Waterfall Model
+1.Once the development process moves to the next phase, it becomes 
+difficult and costly to go back and modify previous stages.
+2.It cannot be used for the projects where requirements are changed 
+frequently.
+3.It is not suitable for complex or large projects.
+4.High amount of risk and uncertainty.
+5.If any stage contains mistakes, those errors propagate to later stages. 
+Since feedback and testing happen late, the overall project risk 
+increases.
+6.The model does not produce a working version of the software until late 
+in the development process. This delays user feedback and makes it 
+difficult to validate requirements early.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 21
+
+2. Iterative Waterfall Model
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 22
+
+
+2. Iterative Waterfall Model
+▪Classical waterfall model is an idealistic model. It assumes that no defect is 
+introduced during any development activity.
+▪But in practice, defects do get introduced in almost every phase of the life 
+cycle. Defects usually get detected much later in the life cycle.
+▪Once a defect is detected, we need to go back to the phase where it was 
+introduced. Redo some of the work during that and all the subsequent 
+phases.
+▪Therefore, we need feedback paths in the classical waterfall model.
+▪Errors should be detected in the same phase in which they are introduced.
+▪The principle of detecting errors as close to their points of commitment as 
+possible is known as phase containment of errors .
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 23
+
+3. Incremental Model
+▪In this model, the software is developed in increment. The system is 
+broken down into several modules which can be incrementally 
+implemented and delivered.
+▪First, the requirements are split into a set of increments. The first 
+increment is a simple working system implementing only a few basic 
+features.
+▪Over successive iterations, successive increments are implemented and 
+delivered to the customer until the desired system is released.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 24
+
+
+3. Incremental Model
+▪The development team first develop the core features of the system. The 
+core product is delivered to the customer for feedback.
+▪These feedbacks are incorporated in the next version.
+▪Each delivered version of the software incorporates additional features 
+over the previous version and also refines the features that were already 
+delivered to the customer. 
+▪Each incremental version is usually developed using an iterative waterfall 
+model of development.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 25
+
+Advantages of Incremental Dev Model
+1.The core modules get tested thoroughly which reduces chances of errors 
+in the final product.
+2.The customer gets a chance to experiment with a partially developed 
+system before the full working version is released.
+3.This model helps finding  exact user requirements much before  fully 
+working system is developed.
+4.The feedback providing at each increment is useful for determining the 
+better final product.
+5.The model is more flexible and able to accommodate changes in 
+requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 26
+
+Disadvantages of Incremental Dev Model
+1.Often, it is difficult to subdivide problems into functional units which can 
+be incrementally implemented and delivered.
+2.This model can be used for very large problems.
+3.It requires more planning and design efforts .
+4.The resulting product cost may exceed.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 27
+
+4. Prototyping Model (Prototype Model)
+▪This model suggests building a working “prototype” of the system, before 
+development of the actual software.
+▪A prototype is a toy and crude implementation of the actual system.
+▪As compared to the actual software, prototype product usually has:
+▪Limited functional capabilities
+▪Low reliability
+▪Inefficient performance.
+▪Prototype usually built using shortcuts which are normally inefficient, 
+inaccurate or dummy functions.
+▪This model is very useful in developing GUI parts of the system.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 28
+
+4. Prototyping Model (Prototype Model)
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 29
+
+
+4. Prototyping Model (Prototype Model)
+▪In this model, software is developed through two major activities:
+1.Prototype construction
+2.Iterative waterfall -based software development.
+▪Prototype development:
+➢A product development starts with initial requirements gathering phase.
+➢A quick design is carried out and prototype is built.
+➢The developed prototype is submitted to the customer for evaluation.
+➢Based on customer feedback, the requirements are refined and the 
+prototype is modified.
+➢This cycle of obtaining customer feedback and modifying the prototype 
+continues till the customer approve the prototype.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 30
+
+4. Prototyping Model (Prototype Model)
+▪After approval of prototype, the actual system is developed using the 
+iterative waterfall approach.
+▪Advantages of Prototype model:
+1.This model is most appropriate for projects with technical uncertainties 
+and unclear requirements.
+2.A partial product is built at initial stage, customers get a chance to have 
+a look of the product.
+3.New requirements can be accommodated easily and missing 
+functionalities cam be identified quickly.
+4.As the partial product is evaluated by the end user, more chance for user 
+satisfaction.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 31
+
+4. Prototyping Model (Prototype Model)
+▪Disadvantages of Prototype model:
+1.The code for prototype model is usually thrown away which is waste of 
+time.
+2.Requirements analysis and specification phase becomes redundant ( ન ક ા મ  ું).
+3.If the end user is not satisfied with the initial prototype, he may lose 
+interest in the final product.
+4.The construction cost of developing the prototype is high.
+5.This model requires extensive participation and involvement of the 
+customers which is not possible every time.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 32
+
+5. Spiral Model
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 33
+
+
+5. Spiral Model
+▪This model is proposed by Barry Boehm in 1988. It is a risk-driven  process 
+model. This model gets its name from the appearance of its diagrammatic 
+representation that looks like a spiral with many loops.
+▪The exact number of loops of the spiral is unknown and can vary from 
+project to project.
+▪Each loop of the spiral represents a phase of the software process:
+▪the innermost loop might be concerned with system feasibility, 
+▪the next loop with system requirements definition,
+▪the next one with system design, and so on.
+▪The main feature of the spiral model is handling unforeseen risks that can 
+show up much after the project has started.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 34
+
+5. Spiral Model
+Each phase in this model is split into four sectors (quadrants). 
+▪
+Quadrant 1: Determine objectives
+➢Identifying the objectives and their relationships. Based on this, the risks 
+involved in meeting the phase objectives are identified.
+➢The alternative solutions possible for the phase are proposed.
+➢Objectives like: performance, functionality, hardware interface etc.
+▪
+Quadrant 2: Identify and resolve risks
+➢During the second quadrant, all the possible solutions are evaluated to 
+select the best possible solution.
+➢Then risks associated with that solution are identified and risks are 
+resolved using the best possible strategy.
+➢At the end of this quadrant, the Prototype  is build for the best solution.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 35
+
+5. Spiral Model
+▪
+Quadrant 3: Develop next level product
+➢During the third quadrant, the identified features are developed and 
+verified through testing.
+➢At the end of the third quadrant, the next version of the software is 
+available.
+▪
+Quadrant 4: Customer evaluation
+➢In this quadrant, review the results i.e. developed version of software.
+➢The customer evaluate the so far developed version of software and 
+planning for the next iteration of the spiral.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 36
+
+5. Spiral Model
+▪With each iteration around the spiral, progressively more complete 
+version of the software gets built.
+▪In spiral model, at any point:
+➢Radius  represents: Cost
+➢Angular dimension  represents: Progress of the current phase .
+▪At the end, all the risks are resolved and software is ready to use.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 37
+
+Advantages of Spiral Model
+1.Risks are analyzed and resolved. So, final product will be more reliable.
+2.Due to user involvement, the user satisfaction is improved.
+3.It is more flexible, as we can easily deal with changes.
+4.New ideas and additional functionalities can be added at later stage.
+5.This model is better suited form complex, large and expensive projects.
+6.It provides cohesion between different stages.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 38
+
+Disadvantages of Spiral Model
+1.Because of complexity, it may be difficult for teams to understand and 
+implement effectively.
+2.Due to its complexity and high cost, the spiral model is generally 
+unsuitable for small or low -risk software projects.
+3.High skilled experts are required for accurate risk management.
+4.Risk analysis and repeated iterations require additional time, resources, 
+and expertise leads to higher cost of development.
+5.Due to multiple evaluations and reviews, this model can be time -
+consuming.
+6.More documents are needed for more umber of spirals.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 39
+
+Spiral model as a Meta model
+▪Meta model means “Model of a models”. A meta model is a model that 
+defines the structure, rules and relationships of other models. It acts as a 
+framework for creating, understanding or analyzing other models.
+▪Spiral model can be viewed as meta model because it incorporates 
+characteristics of other SDLC models.
+▪Single loop of spiral actually represents the Waterfall Model .
+▪Spiral model uses the prototype approach by first building a prototype 
+before developing actual product.
+▪The iterations along the spiral can be considered as supporting the 
+evolutionary model through which complete system is built.
+▪Spiral model includes the step -wise approach of the waterfall model.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 40
+
+6. Rapid Application Development (RAD)
+▪RAD model was proposed by James Martin at IBM in 1991.
+▪In RAD model, development takes place in a series of short cycles or 
+iterations called time boxes .
+▪Instead of building the entire system at once, the project is divided into 
+smaller modules that are developed quickly and integrated later. 
+▪Developers often use automated tools, reusable components, and 
+prototyping techniques to speed up the development process.
+▪The RAD model involves continuous user participation , which allows 
+developers to gather feedback early and make improvements during 
+development. Because of this interaction, the system can be refined 
+quickly and delivered faster than traditional models
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 41
+
+6. Rapid Application Development (RAD)
+▪For this model, the requirements must be clear and well understood 
+initially.
+▪If the project scope is limited, the RAD process enables a development 
+team to deliver a “fully functional system” within very short time periods. 
+(usually 60 –90 days)
+▪The model focuses on minimizing planning and heavy reuse of any 
+existing code through rapid prototyping.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 42
+
+Phases of RAD Model
+1.Business Modeling
+The system identifies business functions, data flow, and how different departments 
+interact with the system.
+2.Data Modeling
+The information collected during business modeling is transformed into data 
+structures. Data objects and their relationships are defined.
+3.Process Modeling
+This phase defines the processes required to manipulate the data objects. It 
+describes how the system will process inputs and generate outputs.
+4.Application Generation
+Actual software development takes place in this phase. Developers use programming 
+tools, reusable components, and code generators to build the application rapidly.
+5.Testing and Turnover
+Testing is conducted to ensure that the system works correctly. Since many 
+components are reused, testing time may be reduced.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 43
+
+6. Rapid Application Development (RAD)
+▪Advantages of RAD
+1.Extreme short development time and faster delivery of application.
+2.It encourages reusability of software components.
+3.Due to high customer involvement, customer satisfaction is improved.
+4.It can easily adapt requirement changes.
+▪Disadvantages of RAD
+1.It requires highly skilled and expert developers.
+2.It is not suitable for systems with high technical risks.
+3.It depends highly on users’ availability.
+4.Requirements must be cleared and well -understood for this model.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 44
+
+Agile development
+▪The agile software development was proposed in the mid -1990s to 
+overcome the shortcomings of the waterfall based models.
+▪The simple meaning of agile : to move quickly.
+▪The agile model help a project to adapt to change requests quickly. So, a 
+major aim of the agile model is to facilitate quick project completion.
+▪Agility is achieved by providing required flexibility to remove unnecessary 
+activities for specific project. Also, anything that wastes time and efforts 
+is avoided.
+▪In agile model, the requirements are decomposed into many small parts 
+that can be incrementally developed. The agile model adopt an 
+incremental and iterative approach.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 45
+
+Agile development
+▪Each iteration is intended to be small and easily manageable and ends 
+within couple of weeks. 
+▪The time to complete an iteration is called a time box which indicates the 
+end date for an iteration does not change. The development team may 
+decide to reduce the delivered functionality during the time box.
+▪For close interactions and clear understanding, each agile project includes 
+a customer representative in the team. 
+▪At the end of each iteration, stakeholder and customer review the 
+progress and re -evaluate requirements.
+▪The developed increment is installed at the customer site. The prominent 
+part of agile model is frequent delivery of software increments to 
+customer.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 46
+
+Agile development
+▪Agile recommended that the team size be kept small (5 -9 people) which 
+would help the members to meaningfully engage in face -to-face 
+communication and lead to a collaborative work environment.
+▪Most popular agile SDLC models are :
+❑Scrum
+❑Extreme programming (XP)
+❑Lean development
+❑Kanban
+❑Atern  (Formerly DSDM – Dynamic System Development Method)
+❑Feature -driven development
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 47
+
+Four core values of Agile Development
+1.Individual interactions are more important than process & tools.
+➢Agile gives higher importance to people and communication  rather 
+than strictly following processes or relying heavily on tools.
+➢Effective collaboration among team members leads to better problem 
+solving and faster development.
+2.Focus on working software rather than thorough documentations.
+➢The documentation is still useful, Agile prioritizes delivering usable 
+software  that provides value to the customer.
+➢A working prototype provides immediate feedback and proves the 
+project is on the right track.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 48
+
+Four core values of Agile Development
+3.Customer Collaboration over Contract Negotiation
+➢Agile treats the customer as a teammate. Agile encourages continuous 
+involvement of the customer  throughout the development process.
+➢Instead of strictly following a contract, developers work closely with 
+customers to understand requirements and adjust the product 
+accordingly based on customer’s feedback.
+4.A focus on responding to change over following a Plan
+➢Agile supports adaptability to changing requirements .
+➢Rather than rigidly sticking to an initial plan, Agile teams modify their 
+approach based on feedback, market changes or new requirements.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 49
+
+12 Agile Principles
+1.Satisfy customer:  Our highest priority is to satisfy the customer through early 
+and continuous delivery of valuable software.
+2.Adapt changes:  Welcome changing requirements, even late in development. 
+Agile processes apply change for the customer’s competitive advantage.
+3.Frequent delivery:  Deliver working software frequently, from a couple of 
+weeks to a couple of months, with a preference to the shorter timescale.
+4.Work together:  Business people and developers must work together daily 
+throughout the project.
+5.Work in motivation:  Build projects around motivated individuals. Give them 
+the environment and support they need and trust them to get the job done.
+6.Face to face conversion:  The most efficient and effective method of conveying 
+information to and within a development team is face -to-face conversation.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 50
+
+12 Agile Principles
+7.Working software:  Working software is the primary measure of progress.
+8.Sustainable development:  Agile processes promote sustainable development. 
+The sponsors, developers and users should be able to maintain a constant pace 
+indefinitely.
+9.Continuous attention:  Continuous attention to technical excellence and good 
+design enhances agility.
+10.Simplicity: Simplicity – the art of maximizing the amount of work not done —is 
+essential. (i.e. focusing only on the features that provide real value.
+Unnecessary complexity or features should be avoided.)
+11.Self-organizing team:  The best architectures, requirements and designs 
+emerge from self – organizing teams.
+12.Regular reflection:  At regular intervals, the team reflects on how to become 
+more effective, then tunes and adjusts its behavior accordingly.
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 51
+
+Comparison of Agile Model with traditional Models
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 52Traditional Model Approach Agile Approach
+It is process oriented. It is people oriented.
+It is less flexible. It is more  flexible.
+It is based on command -and-control 
+project management.It is based on leadership and collaboration 
+project management.
+In general - waterfall, spiral or prototype 
+approach.In it - evolutionary approach.
+Compare to agile, this approach more 
+focuses on documentation.Less focusing on documentation.
+Longer phased for project planning with 
+a rigid plan.Short sprints for planning and delivering 
+with high adjustability.
+Does not involve customers continuously. Involvement of customers is continuous.
+
+Comparison of Agile Model with traditional Models
+Chintan A Gajjar, ITD, Dr S & S S Ghandhy College of Engg & Tech, Surat 53Traditional Model Approach Agile Approach
+Clear initial requirements.Creative, innovative and unclear 
+requirements.
+Development teams are hierarchically 
+organized.Development teams are self -organised.
+This approach is better for small scale 
+projects.This approach is better for large scale 
+projects.
+Development cost - relatively low. Development cost - high.
+Testing approach - sequential (post 
+development).Testing approach - concurrent with 
+development.
+Security - provides low security. Security - provides high security.
+Traditional models - waterfall, spiral, 
+incremental model.Agile models - scrum, XP model, crystal 
+model, (ASD), kanban.
+

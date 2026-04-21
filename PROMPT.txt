@@ -1,0 +1,372 @@
+============================================================================================
+MASTER PROMPT — FSD SEM 2 INTERACTIVE LEARNING WEBSITE
+============================================================================================
+
+Build a complete, single-file interactive learning website (HTML + CSS + JS) for a Diploma
+IT Sem 2 student covering two full units of "Fundamentals of Software Development":
+
+  • Unit 1 — Introduction to Software Development Process
+  • Unit 2 — Software Life Cycle Models
+  • Unit 3 — Software Requirement Analysis
+
+===================== DESIGN DIRECTION =====================
+
+Go for a dark-mode "tech lab / terminal meets modern documentation" aesthetic:
+- Background: deep #0d0f14 with subtle grid/dot-matrix pattern
+- Accent: electric cyan (#00e5ff) and amber (#ffb300) for highlights
+- Typography: "Space Mono" (headings/code feel) + "IBM Plex Sans" (body)
+- Glassmorphism cards with thin cyan borders and soft glow
+- Smooth fade-in + slide-up animations on scroll (Intersection Observer)
+- Progress bar at the top showing scroll progress
+- Sidebar navigation that highlights the active section
+- Each unit gets a distinct accent color (Unit 1 = cyan, Unit 2 = amber)
+
+===================== SITE STRUCTURE =====================
+
+1. HERO SECTION
+   - Title: "Fundamentals of Software Development" with animated typing effect
+   - Subtitle: "Sem 2 | Diploma IT — Deep Learning Guide"
+   - Animated SVG showing gears/code transforming into a layered structure
+
+2. TABLE OF CONTENTS (sticky sidebar)
+   - All major topics listed, click-scrolls to section
+   - Active section highlighted with glowing cyan dot
+
+===================== UNIT 1 CONTENT =====================
+
+SECTION 1.1 — What is Software?
+- Side-by-side card layout: Pressman's definition vs IEEE definition
+- Animated icons for each component (Instructions = terminal icon, Data Structures = database icon, Documents = document icon)
+- Key distinction highlighted: "Software ≠ Hardware"
+
+SECTION 1.2 — Software Characteristics (3 core traits)
+- Interactive ANIMATED DIAGRAM: "The Bathtub Curve vs Software Failure Curve"
+  Draw both curves on an SVG canvas with:
+    → Hardware "bathtub curve" in red (high early failure → stable → wear out)
+    → Software "idealized curve" in cyan (high early → stable flat)
+    → Software "actual curve" in amber (with spikes at each maintenance event)
+  Use CSS animations to draw these curves line-by-line when scrolled into view
+  Add hover tooltips on each region: "Infant Mortality", "Stable Phase", "Wear Out", "Maintenance Spike"
+
+- Characteristic cards:
+  1. Engineered not Manufactured — flip card showing s/w vs h/w comparison
+  2. Doesn't Wear Out but Deteriorates — links to bathtub diagram above
+  3. Custom Built + Reusable — animated showing modular blocks snapping together
+
+SECTION 1.3 — Software Application Domains
+- Hexagonal grid layout, one hex per domain (7 total)
+- Each hex: icon + name + real example
+  1. System Software (terminal icon) — OS, Compilers
+  2. Application Software (window icon) — MS Office
+  3. Engineering/Scientific (beaker icon) — CAD
+  4. Embedded (chip icon) — Traffic control, Appliances
+  5. Web Applications (globe icon) — Email, Online banking
+  6. Product Line (box-stack icon) — Inventory control
+  7. AI Software (brain icon) — Alexa, Chatbots
+- Clicking any hex expands a description panel below
+
+SECTION 1.4 — Web App Characteristics
+- Animated checklist-style reveal: 9 characteristics with icons
+  (Network Intensiveness, Availability, Data Driven, Performance, Unpredictable Load,
+  Concurrency, Content Sensitive, Security, Aesthetics, Responsive)
+- Interactive "WebApp Health Dashboard" mockup:
+  A fake dashboard showing dials/meters for: Availability %, Response Time, Load, Security Score
+  Sliders allow user to adjust values and see a "status" change (just cosmetic/educational)
+
+SECTION 1.5 — Software Engineering: Layered Technology
+- 3D-style INTERACTIVE LAYER DIAGRAM (pure CSS/JS 3D transform):
+  Four concentric ellipse layers stacked like a cake, each animates up on hover:
+    Layer 1 (bottom, widest, darkest): "A Quality Focus" — glows gold
+    Layer 2: "Process" — glows cyan
+    Layer 3: "Methods" — glows green
+    Layer 4 (top, smallest): "Tools" — glows purple
+  Clicking any layer slides open a detail panel explaining that layer fully
+  IEEE definition of Software Engineering shown prominently
+
+SECTION 1.6 — Software Myths
+- Three columns: Management Myths | Customer Myths | Developer Myths
+- Each myth shown as a "MYTH vs REALITY" card with:
+  → Red badge showing the myth
+  → Green badge revealing the reality
+  → Toggle animation between them on click
+- Total: 3 + 2 + 4 = 9 myth cards
+
+SECTION 1.7 — Framework Activities + Umbrella Activities
+- ANIMATED PROCESS PIPELINE (horizontal scrolling):
+  Six boxes connected by animated flowing arrows:
+  [Communication] → [Planning] → [Modeling] → [Construction] → [Deployment] → [Maintenance]
+  Each box: icon + name + one-line goal + output
+  When hovered, box expands to show full details
+
+- UMBRELLA ACTIVITIES visualized as an "umbrella" SVG:
+  8 ribs of an umbrella, each labeled with one umbrella activity
+  Hovering a rib highlights it and shows description in center
+  Umbrella covers the pipeline below it (visual metaphor)
+
+===================== UNIT 2 CONTENT =====================
+
+SECTION 2.1 — What is SDLC?
+- Definition card + "Why We Need SDLC" as 6 animated bullet points
+- SDLC stages table rendered as a beautiful interactive table:
+  Stage | Description | Activity/Document
+  Rows animate in sequentially
+
+SECTION 2.2 — Model 1: Classical Waterfall Model
+- ANIMATED WATERFALL DIAGRAM:
+  Six boxes cascade down like actual water. CSS animation shows water flowing
+  from one phase to the next (use CSS clip-path animated waterfalls).
+  Phases: Feasibility Study → Requirement Analysis → Design → Coding & Unit Testing
+          → Integration & System Testing → Maintenance
+- Each phase clickable, reveals a panel with:
+  → Goal, Activities, Output, and a real-world analogy
+
+- BAR CHART (pure CSS/JS animated):
+  Show effort distribution: Req Sp, Design, Coding, Test, Maintenance
+  Maintenance bar is tallest (60%), animated counter fills up on scroll
+
+- Types of Maintenance: 4 cards for Corrective, Perfective, Adaptive, Preventive
+  Each card has a unique icon and color
+
+- Advantages (5) + Disadvantages (6): two-column card grid with ✅ and ❌ icons
+
+- FEASIBILITY STUDY DEEP DIVE:
+  Three animated circular diagrams (Venn-style overlap) for:
+  Technical Feasibility | Economic Feasibility | Operational Feasibility
+  Each circle: color-coded, hoverable for full definition
+
+- TESTING TYPES explained:
+  α (Alpha) Testing | β (Beta) Testing | Acceptance Testing
+  Three cards with unique visuals
+
+SECTION 2.3 — Model 2: Iterative Waterfall Model
+- Same waterfall diagram but with BACKWARD FEEDBACK ARROWS animated in red/amber
+  showing phase-containment of errors concept
+- "Phase Containment of Errors" concept box: highlighted callout with explanation
+- Show comparison: Classical vs Iterative waterfall as side-by-side diagrams
+
+SECTION 2.4 — Model 3: Incremental Model
+- ANIMATED CONCENTRIC CIRCLES SIMULATOR:
+  Three stages shown: [A] → [A+B] → [A+B+C]
+  Each circle animates outward, new ring highlights in amber
+  User can click "Next Increment" button to advance the animation
+- Advantages (5) + Disadvantages (4) grid cards
+
+SECTION 2.5 — Model 4: Prototype Model
+- INTERACTIVE PROTOTYPE CYCLE DIAGRAM:
+  Animated circular flowchart:
+  Requirement Gathering → Quick Design → Build Prototype →
+  Customer Evaluation → Refine Requirements → (loops back)
+  After approval: → Design → Implement → Test → Maintain
+  Each node glows when active in the animation loop
+  "Play/Pause" animation button
+
+- Advantages (4) + Disadvantages (5) grid cards
+
+SECTION 2.6 — Model 5: Spiral Model (MOST COMPLEX — give it the most visual depth)
+- INTERACTIVE 3D SPIRAL SIMULATOR:
+  Draw an actual animated SVG spiral with concentric rings
+  Each ring = one phase of development, radius = cost, angular progress = phase progress
+  The spiral animates outward ring by ring
+  Four quadrants labeled on each ring:
+    Q1 (top-left): Determine Objectives
+    Q2 (top-right): Identify & Resolve Risks
+    Q3 (bottom-right): Develop Next Version
+    Q4 (bottom-left): Customer Evaluation
+  
+  User controls: "Next Phase" button advances spiral outward
+  Currently active quadrant highlights with a glowing overlay
+  Cost meter fills up as spiral grows (radius = cost visual metaphor)
+  
+- Spiral as Meta Model: visual diagram showing Waterfall/Prototype/Incremental nested inside Spiral
+- Advantages (6) + Disadvantages (6) grid cards
+
+SECTION 2.7 — Model 6: RAD Model
+- TIMELINE DIAGRAM showing 60-90 day development cycle
+- Five phases as horizontal pipeline:
+  Business Modeling → Data Modeling → Process Modeling → Application Generation → Testing & Turnover
+- "Time Box" concept highlighted with animated countdown visual
+- Advantages (4) + Disadvantages (4)
+
+SECTION 2.8 — Agile Development
+- AGILE SPRINT SIMULATOR (interactive):
+  Show a sprint board (Kanban-style): Backlog | In Progress | Done
+  Add 5 pre-defined "User Story" cards that user can drag across columns
+  OR use "Auto Sprint" button to animate cards moving through columns
+
+- FOUR CORE VALUES displayed as 4 large quote cards:
+  Styled like "vs" battle cards showing old way vs agile way:
+  "Process & Tools" crossed out → "Individuals & Interactions" highlighted
+  "Comprehensive Documentation" crossed out → "Working Software" highlighted
+  etc.
+
+- 12 AGILE PRINCIPLES displayed as a 3×4 grid of numbered cards
+  Each card: principle number (large), principle name, short explanation
+  Hover reveals full detail
+
+- COMPARISON TABLE (Traditional vs Agile):
+  Beautiful striped table with 12 rows of comparison
+  Traditional cells: slightly red-tinted
+  Agile cells: slightly cyan-tinted
+
+===================== UNIT 3 CONTENT =====================
+
+SECTION 3.1 — Concept of Software Requirement
+
+Definition card (IEEE) highlighted with a glowing border: "A condition or capability needed by a user to solve a problem or achieve an objective."
+
+"Why We Need Requirements" as 4 animated bullet points (Features, Expectations, Behavior, Constraints).
+
+SYSTEM ANALYST ROLE: A dedicated profile card showing the analyst's main job: gathering information, analyzing it, and removing ambiguities and inconsistencies.
+
+SECTION 3.2 — Requirement Gathering
+
+ANIMATED PROCESS PIPELINE:
+Customer Meeting → Market Research → Analyzing Existing Docs → Requirement Output
+A glowing pulse travels through the pipeline on scroll.
+
+Goal Box: Highlighted callout explaining that gathering is the "discovery phase" to remove incompleteness and inconsistencies.
+
+INTERACTIVE GATHERING TECHNIQUES DASHBOARD:
+A 3x5 grid of clickable cards for all 13 techniques:
+Interview | Survey/Questionnaire | Brainstorming | Observation | Interface Analysis | Task Analysis | Form Analysis | Group Discussion | Prototyping | Document Analysis | Use Cases & Scenarios | Role-play | Reverse Engineering
+
+Each card features a unique, relevant icon (e.g., a magnifying glass for Observation, gears rotating backward for Reverse Engineering).
+
+Hovering over a card flips it to reveal a concise explanation of the technique based on the provided material.
+
+PROTOTYPING CYCLE ANIMATION (Mini-diagram):
+Requirement → Build Prototype → Client Evaluation → Change Application → Loop until User Satisfaction.
+
+SECTION 3.3 — Requirement Analysis
+
+3-STEP ANIMATED FLOWCHART:
+
+Eliciting Requirements (Extracting exact needs)
+
+Analyzing Requirements (Making them clear and unambiguous)
+
+Recording Requirements (Storing as use cases, natural language)
+Arrows animate between the steps.
+
+"Problem Resolution" Interactive Tool:
+Three warning-style cards that user can click to resolve:
+
+Anomaly (Ambiguity)
+
+Inconsistency (Contradiction)
+
+Incompleteness (Overlooked requirements)
+Clicking "Resolve" checks them off with a green ✅ icon.
+
+Analyst's Question Checklist: 5 questions (What is the problem?, What are the inputs?, etc.) rendered as a sleek checklist.
+
+SECTION 3.4 — Software Requirement Specification (SRS)
+
+THE "BLACK-BOX" CONCEPT VISUAL:
+Animated diagram showing Customer Ideas (Inputs) → [Black Box / SRS Document] → Formal Document (Output). The Black Box explicitly states "Describes WHAT, not HOW".
+
+Features & Importance: A two-column card grid with ✅ icons detailing benefits (Foundation for SDLC, Enhances communication, Reduces cost/time, Speeds up testing).
+
+INTERACTIVE "USERS OF SRS" WHEEL:
+A circular menu with the SRS document in the center. Surrounding it are clickable nodes:
+Customers/Clients | Project Managers | Software Developers | Testers | UI/UX Designers | Ops & Maintenance | Trainers
+Clicking a node expands a speech bubble explaining how that specific role uses the SRS (e.g., Testers: "To prepare test cases and strategies").
+
+SECTION 3.5 — Characteristics of an SRS (Good vs. Bad)
+
+GOOD SRS CHARACTERISTICS (14 points):
+Rendered as a responsive grid of "Badges" (Concise, Complete, Consistent, Conceptual integrity, Structured, Feasible, Black box view, Verifiable, Adaptable, Maintainable, Modifiability, Portable, User-oriented, Unambiguous, Traceable, Prioritization).
+Hovering over a badge reveals its definition.
+
+BAD SRS CHARACTERISTICS:
+Rendered as 5 "Red Flag" warning cards:
+🚩 Over specification (focusing on 'how')
+🚩 Forward references
+🚩 Wishful thinking (unrealistic)
+🚩 Lack of clarity
+🚩 Non-verifiable
+
+SECTION 3.6 — Functional vs. Non-Functional Requirements
+
+DEFINITION SPLIT-SCREEN:
+Left Side (Blue tint): Functional Requirements (Defines functions, core services, starts with a 'verb').
+Right Side (Purple tint): Non-Functional Requirements (Defines constraints, quality attributes, measurable).
+
+ATM FUNCTIONAL SIMULATOR (Interactive Example):
+Show a stylized ATM screen interface.
+User can click two buttons: "Withdraw Cash" or "Print Mini Statement".
+Clicking triggers an animated step-by-step breakdown (R 1.1 to R 1.5):
+
+Card entry → PIN entry → Operation select → Account type → Result.
+Each step highlights the specific "Input" and "Output" as described in the text.
+
+NON-FUNCTIONAL ATTRIBUTES DASHBOARD:
+8 animated metric dials or progress bars for: Reliability (99.9%), Usability, Performance (1000 tx/sec), Security, Portability, Scalability, Availability (24/7), Maintainability, Interoperability.
+
+COMPARISON TABLE (Functional vs. Non-Functional):
+Beautiful striped table with 9 rows of comparison.
+Functional cells: slightly blue-tinted.
+Non-Functional cells: slightly purple-tinted.
+Rows highlight on mouse hover for easy reading.
+
+===================== GLOBAL FEATURES =====================
+
+QUIZ SECTION (after each unit):
+  multiple choice questions
+  Show score + correct answers highlighted after submission
+  Questions drawn from the material above (write them yourself)
+  Flashcards
+
+CONNECTIONS BETWEEN TOPICS:
+  How they relate?
+  Very Slight difference
+  etc.
+
+SEARCH BAR:
+  Simple JS text search that highlights matching sections on the page
+  
+PROGRESS TRACKER:
+  Local-storage based checklist: user can mark topics as "Learned"
+  Percentage completion shown in hero section
+
+PRINT/EXPORT NOTE:
+  A "Study Notes" button that generates a clean printable summary
+  (just window.print() with a print stylesheet)
+
+===================== TECHNICAL REQUIREMENTS =====================
+
+- Single HTML file, no external dependencies except:
+  → Google Fonts (Space Mono + IBM Plex Sans)
+  → No frameworks, pure vanilla HTML/CSS/JS
+- All diagrams: pure SVG or CSS, no external image files
+- All animations: CSS keyframes + JS Intersection Observer
+- Responsive: works on mobile (sidebar collapses to hamburger menu)
+- Dark mode only (no toggle needed)
+- All interactive elements have clear hover states and cursor: pointer
+- Smooth scroll behavior throughout
+
+===================== CONTENT ACCURACY NOTE =====================
+
+All content must be accurate to the following source material:
+- Roger Pressman's definition of software (Instructions + Data Structures + Documents)
+- IEEE definition of software engineering
+- All 6 framework activities with correct outputs
+- All 8 umbrella activities
+- All 9 software myths (3 Management + 2 Customer + 4 Developer) with correct realities
+- Classical Waterfall: 6 phases, advantages/disadvantages as listed
+- Iterative Waterfall: phase containment of errors concept
+- Incremental Model: core-first delivery approach
+- Prototype Model: two stages (prototype construction + iterative waterfall development)
+- Spiral Model: Barry Boehm 1988, 4 quadrants, meta-model concept, radius=cost, angle=progress
+- RAD Model: James Martin 1991 at IBM, 60-90 day time boxes, 5 phases
+- Agile: proposed mid-1990s, 4 core values, 12 principles, team size 5-9
+
+Add your own creative diagrams, metaphors, and real-world examples BEYOND the source
+material wherever they help understanding. Examples:
+- For software deterioration: compare to a recipe that gets modified badly over time
+- For waterfall disadvantages: compare to building a house with no floor plan changes allowed
+- For spiral model: compare to planning a road trip with risk checkpoints at each city
+
+============================================================================================
+END OF PROMPT
+============================================================================================
