@@ -1,0 +1,554 @@
+
+<!-- ==================== UNIT 2 ==================== -->
+
+<!-- SECTION 2.1 — What is SDLC? -->
+<section class="section" id="s2-1">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.1</span>
+  <h2 class="section-title">What is SDLC?</h2>
+  <p class="section-desc">Software Development Life Cycle — a process to design, develop, and test high quality software meeting customer requirements within time and cost.</p>
+  
+  <div class="card card-amber" style="margin-bottom:24px">
+    <div class="card-title" style="color:var(--amber)">📖 Definition</div>
+    <div class="card-text" style="font-style:italic">"SDLC is a process used by the software industry to design, develop and test high quality software, which meets exact customer's requirements and completion within time and cost estimation."</div>
+    <div class="card-text" style="margin-top:8px">A life cycle model is a descriptive and diagrammatic representation of the software life cycle — all activities required to make a software product transit through its phases.</div>
+  </div>
+  
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--amber)">Why We Need SDLC Models</h3>
+  <div class="card-grid card-grid-3" style="margin-bottom:30px">
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">📋</div><div class="card-text">Provides systematic guidelines for suitable project development process</div></div>
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">📊</div><div class="card-text">Effective project planning and management — managers can monitor progress</div></div>
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">⭐</div><div class="card-text">Necessary to improve software quality</div></div>
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">💰</div><div class="card-text">Reduces development cost and time by organizing tasks logically</div></div>
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">📄</div><div class="card-text">Documentation enhances understanding among stakeholders</div></div>
+    <div class="card animate-in"><div style="font-size:24px;margin-bottom:8px">🎯</div><div class="card-text">Defines entry and exit criteria for every phase to chart progress</div></div>
+  </div>
+
+  <!-- SDLC Stages Table -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--amber)">SDLC Stages</h3>
+  <table class="comp-table">
+    <thead><tr><th>Stage</th><th>Description</th><th>Activity / Document</th></tr></thead>
+    <tbody>
+      <tr><td style="color:var(--amber);font-weight:600">Feasibility Study</td><td>Evaluate technical and economic viability</td><td>Feasibility Report</td></tr>
+      <tr><td style="color:var(--amber);font-weight:600">Requirement Analysis</td><td>Gather and document requirements</td><td>SRS Document</td></tr>
+      <tr><td style="color:var(--amber);font-weight:600">System Design</td><td>Design system architecture</td><td>High-Level & Low-Level Design Documents</td></tr>
+      <tr><td style="color:var(--amber);font-weight:600">Implementation</td><td>Develop software through coding</td><td>Functional Software Modules</td></tr>
+      <tr><td style="color:var(--amber);font-weight:600">Testing</td><td>Verify and validate software</td><td>Identify & Remove Errors</td></tr>
+      <tr><td style="color:var(--amber);font-weight:600">Maintenance</td><td>Update and improve software</td><td>Corrective, Features Enhancement</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- SECTION 2.2 — Classical Waterfall Model -->
+<section class="section" id="s2-2">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.2</span>
+  <h2 class="section-title">Classical Waterfall Model</h2>
+  <p class="section-desc">Proposed by Royce in the 1970s. The simplest, most intuitive model — phases cascade down like a waterfall. Think of building a house with no plan changes allowed after each stage.</p>
+  
+  <!-- Waterfall Diagram -->
+  <div class="waterfall" id="waterfallDiagram">
+    <div class="wf-phase" onclick="toggleWfDetail(0)"><div class="wf-num">1</div><div class="wf-name">Feasibility Study</div></div>
+    <div class="wf-connector"></div>
+    <div class="wf-phase" onclick="toggleWfDetail(1)"><div class="wf-num">2</div><div class="wf-name">Requirement Analysis & Specification</div></div>
+    <div class="wf-connector" style="margin-left:58px"></div>
+    <div class="wf-phase" onclick="toggleWfDetail(2)"><div class="wf-num">3</div><div class="wf-name">Design</div></div>
+    <div class="wf-connector" style="margin-left:98px"></div>
+    <div class="wf-phase" onclick="toggleWfDetail(3)"><div class="wf-num">4</div><div class="wf-name">Coding & Unit Testing</div></div>
+    <div class="wf-connector" style="margin-left:138px"></div>
+    <div class="wf-phase" onclick="toggleWfDetail(4)"><div class="wf-num">5</div><div class="wf-name">Integration & System Testing</div></div>
+    <div class="wf-connector" style="margin-left:178px"></div>
+    <div class="wf-phase" onclick="toggleWfDetail(5)"><div class="wf-num">6</div><div class="wf-name">Maintenance</div></div>
+  </div>
+  <div id="wfDetailPanel" class="wf-detail"></div>
+
+  <!-- Bar Chart -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">📊 Effort Distribution</h3>
+  <div class="bar-chart" id="effortChart">
+    <div class="bar-col"><div class="bar" style="height:0;background:linear-gradient(to top,#ffb300,#ffb30060)" data-target="60"><div class="bar-value">10%</div></div><div class="bar-label">Req. Spec</div></div>
+    <div class="bar-col"><div class="bar" style="height:0;background:linear-gradient(to top,#00e5ff,#00e5ff60)" data-target="80"><div class="bar-value">15%</div></div><div class="bar-label">Design</div></div>
+    <div class="bar-col"><div class="bar" style="height:0;background:linear-gradient(to top,#00e676,#00e67660)" data-target="100"><div class="bar-value">20%</div></div><div class="bar-label">Coding</div></div>
+    <div class="bar-col"><div class="bar" style="height:0;background:linear-gradient(to top,#b388ff,#b388ff60)" data-target="120"><div class="bar-value">25%</div></div><div class="bar-label">Testing</div></div>
+    <div class="bar-col"><div class="bar" style="height:0;background:linear-gradient(to top,#ff5252,#ff525260)" data-target="200"><div class="bar-value">60%</div></div><div class="bar-label">Maintenance</div></div>
+  </div>
+  <p class="card-text" style="text-align:center;font-style:italic">Maintenance phase consumes the most effort (~60%) because customers require bug fixes and feature extensions.</p>
+
+  <!-- Types of Maintenance -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">🔧 Types of Maintenance</h3>
+  <div class="card-grid card-grid-4">
+    <div class="card" style="border-left:3px solid #ff5252"><div style="font-size:24px">🐛</div><div class="card-title">Corrective</div><div class="card-text">Fixing errors/bugs not discovered during development</div></div>
+    <div class="card" style="border-left:3px solid #00e676"><div style="font-size:24px">⬆️</div><div class="card-title">Perfective</div><div class="card-text">Improving performance & implementing new customer requirements</div></div>
+    <div class="card" style="border-left:3px solid #00e5ff"><div style="font-size:24px">🔄</div><div class="card-title">Adaptive</div><div class="card-text">Porting software to new environments (hardware, OS, regulations)</div></div>
+    <div class="card" style="border-left:3px solid #ffb300"><div style="font-size:24px">🛡️</div><div class="card-title">Preventive</div><div class="card-text">Scheduled maintenance to prevent downtime & reduce failure likelihood</div></div>
+  </div>
+
+  <!-- Advantages / Disadvantages -->
+  <div class="card-grid card-grid-2" style="margin-top:30px">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <div class="card-title" style="color:var(--green)">✅ Advantages</div>
+      <ul style="list-style:none;padding:0;margin-top:12px" class="card-text">
+        <li style="padding:6px 0">✅ Simple and easy to understand and follow</li>
+        <li style="padding:6px 0">✅ Clearly defined stages with well-defined I/O</li>
+        <li style="padding:6px 0">✅ Works well for smaller, well-understood projects</li>
+        <li style="padding:6px 0">✅ Progress easily tracked via milestones</li>
+        <li style="padding:6px 0">✅ Results can be well documented</li>
+      </ul>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red)">
+      <div class="card-title" style="color:var(--red)">❌ Disadvantages</div>
+      <ul style="list-style:none;padding:0;margin-top:12px" class="card-text">
+        <li style="padding:6px 0">❌ Difficult and costly to go back after moving forward</li>
+        <li style="padding:6px 0">❌ Cannot handle frequently changing requirements</li>
+        <li style="padding:6px 0">❌ Not suitable for complex or large projects</li>
+        <li style="padding:6px 0">❌ High risk and uncertainty</li>
+        <li style="padding:6px 0">❌ Errors propagate to later stages</li>
+        <li style="padding:6px 0">❌ No working version until late in development</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Feasibility Study Deep Dive -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">🔍 Feasibility Study Deep Dive</h3>
+  <div class="venn-container">
+    <div class="venn-circle" style="background:#00e5ff15;border:2px solid var(--cyan);margin-right:-30px" onclick="alert('Technical Feasibility: Evaluates whether the required technology, tools, hardware, and technical expertise are available to develop the proposed system.')">
+      <div><div style="font-size:24px">⚙️</div>Technical<br>Feasibility</div>
+    </div>
+    <div class="venn-circle" style="background:#ffb30015;border:2px solid var(--amber);z-index:1" onclick="alert('Economic Feasibility: Determines if the project is financially viable by comparing expected benefits with estimated costs for development, implementation, operation, and maintenance.')">
+      <div><div style="font-size:24px">💰</div>Economic<br>Feasibility</div>
+    </div>
+    <div class="venn-circle" style="background:#00e67615;border:2px solid var(--green);margin-left:-30px" onclick="alert('Operational Feasibility: Evaluates how well the system fits within the existing organization and whether it will be accepted by its intended users.')">
+      <div><div style="font-size:24px">🏢</div>Operational<br>Feasibility</div>
+    </div>
+  </div>
+
+  <!-- Testing Types -->
+  <h3 style="font-size:16px;margin:30px 0 16px;color:var(--amber)">🧪 Testing Types</h3>
+  <div class="card-grid card-grid-3">
+    <div class="card card-cyan"><div style="font-size:32px;margin-bottom:8px">α</div><div class="card-title">Alpha Testing</div><div class="card-text">System testing performed by the <strong>development team</strong> internally.</div></div>
+    <div class="card card-amber"><div style="font-size:32px;margin-bottom:8px">β</div><div class="card-title">Beta Testing</div><div class="card-text">System testing by a <strong>friendly set of customers</strong> in real environment.</div></div>
+    <div class="card" style="border-color:#00e67630"><div style="font-size:32px;margin-bottom:8px">✓</div><div class="card-title">Acceptance Testing</div><div class="card-text">Testing by the <strong>customer after delivery</strong> — determines accept or reject.</div></div>
+  </div>
+</section>
+
+<!-- SECTION 2.3 — Iterative Waterfall Model -->
+<section class="section" id="s2-3">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.3</span>
+  <h2 class="section-title">Iterative Waterfall Model</h2>
+  <p class="section-desc">The Classical Waterfall is idealistic — it assumes no defects. The Iterative model adds feedback paths to catch and correct errors early.</p>
+  
+  <div class="card card-amber" style="border-left:4px solid var(--amber);margin-bottom:24px">
+    <div class="card-title" style="color:var(--amber)">💡 Phase Containment of Errors</div>
+    <div class="card-text">The principle of detecting errors as close to their point of introduction as possible. In practice, defects get introduced in almost every phase. Once detected, we must go back and redo work from that phase onwards.</div>
+  </div>
+
+  <div class="card-grid card-grid-2">
+    <div class="card">
+      <div class="card-title">Classical Waterfall</div>
+      <div style="font-size:13px;color:var(--txt-dim);margin-top:8px">
+        <div style="padding:4px 0">1. Feasibility Study ↓</div>
+        <div style="padding:4px 0">2. Requirements ↓</div>
+        <div style="padding:4px 0">3. Design ↓</div>
+        <div style="padding:4px 0">4. Coding ↓</div>
+        <div style="padding:4px 0">5. Testing ↓</div>
+        <div style="padding:4px 0">6. Maintenance</div>
+        <div style="margin-top:12px;padding:8px;background:#ff525215;border-radius:6px;color:#ff5252;font-size:12px">⚠️ No backward paths — errors flow downstream unchecked</div>
+      </div>
+    </div>
+    <div class="card" style="border-color:var(--amber-dim)">
+      <div class="card-title" style="color:var(--amber)">Iterative Waterfall</div>
+      <div style="font-size:13px;color:var(--txt-dim);margin-top:8px">
+        <div style="padding:4px 0">1. Feasibility Study ↓ <span style="color:var(--red)">↩</span></div>
+        <div style="padding:4px 0">2. Requirements ↓ <span style="color:var(--red)">↩</span></div>
+        <div style="padding:4px 0">3. Design ↓ <span style="color:var(--red)">↩</span></div>
+        <div style="padding:4px 0">4. Coding ↓ <span style="color:var(--red)">↩</span></div>
+        <div style="padding:4px 0">5. Testing ↓ <span style="color:var(--red)">↩</span></div>
+        <div style="padding:4px 0">6. Maintenance</div>
+        <div style="margin-top:12px;padding:8px;background:#00e67615;border-radius:6px;color:#00e676;font-size:12px">✅ Feedback arrows allow going back to fix errors early</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2.4 — Incremental Model -->
+<section class="section" id="s2-4">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.4</span>
+  <h2 class="section-title">Incremental Model</h2>
+  <p class="section-desc">Software broken into increments — core features developed first, then expanded with each delivery cycle.</p>
+  
+  <!-- Animated Circles -->
+  <div style="text-align:center;padding:30px 0">
+    <div class="inc-circles" id="incCircles">
+      <div class="inc-circle" style="width:100px;height:100px;background:#00e5ff15;border:2px solid var(--cyan)">
+        <span style="color:var(--cyan);font-size:24px">A</span>
+      </div>
+      <div style="font-size:24px;color:var(--txt-dim)">→</div>
+      <div class="inc-circle" style="width:140px;height:140px;background:#ffb30010;border:2px solid var(--amber)">
+        <div style="width:80px;height:80px;border-radius:50%;background:#00e5ff15;border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center"><span style="color:var(--cyan)">A</span></div>
+        <span style="color:var(--amber);position:absolute;top:8px;right:18px;font-size:14px">+B</span>
+      </div>
+      <div style="font-size:24px;color:var(--txt-dim)">→</div>
+      <div class="inc-circle" style="width:180px;height:180px;background:#00e67610;border:2px solid var(--green)">
+        <div style="width:120px;height:120px;border-radius:50%;background:#ffb30010;border:1px solid var(--amber);display:flex;align-items:center;justify-content:center">
+          <div style="width:70px;height:70px;border-radius:50%;background:#00e5ff15;border:1px solid var(--cyan);display:flex;align-items:center;justify-content:center"><span style="color:var(--cyan)">A</span></div>
+        </div>
+        <span style="color:var(--green);position:absolute;top:8px;right:18px;font-size:14px">+C</span>
+      </div>
+    </div>
+    <p class="card-text" style="margin-top:16px">Each increment adds new functionality. Core product (A) is delivered first for feedback, then enhanced progressively.</p>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:20px">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <div class="card-title" style="color:var(--green)">✅ Advantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">✅ Core modules tested thoroughly</li>
+        <li style="padding:4px 0">✅ Customer experiments with partial system early</li>
+        <li style="padding:4px 0">✅ Exact user requirements found early</li>
+        <li style="padding:4px 0">✅ Feedback at each increment guides final product</li>
+        <li style="padding:4px 0">✅ More flexible to accommodate changes</li>
+      </ul>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red)">
+      <div class="card-title" style="color:var(--red)">❌ Disadvantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">❌ Difficult to subdivide into functional increments</li>
+        <li style="padding:4px 0">❌ Best suited for very large problems</li>
+        <li style="padding:4px 0">❌ Requires more planning and design effort</li>
+        <li style="padding:4px 0">❌ Resulting product cost may exceed estimates</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2.5 — Prototype Model -->
+<section class="section" id="s2-5">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.5</span>
+  <h2 class="section-title">Prototype Model</h2>
+  <p class="section-desc">Build a "toy" working version first, get customer feedback, refine, then develop the actual system.</p>
+  
+  <!-- Interactive Prototype Cycle -->
+  <div class="card" style="padding:30px">
+    <div class="card-title" style="text-align:center;margin-bottom:20px">🔄 Prototype Cycle — <button class="btn btn-outline" style="padding:4px 12px;font-size:11px" onclick="toggleProtoCycle()" id="protoBtn">▶ Play</button></div>
+    <div class="proto-cycle" id="protoCycle">
+      <div class="proto-node" data-step="0">📋 Req. Gathering</div>
+      <div class="proto-arrow">→</div>
+      <div class="proto-node" data-step="1">✏️ Quick Design</div>
+      <div class="proto-arrow">→</div>
+      <div class="proto-node" data-step="2">🏗️ Build Prototype</div>
+      <div class="proto-arrow">→</div>
+      <div class="proto-node" data-step="3">👤 Customer Eval</div>
+      <div class="proto-arrow">→</div>
+      <div class="proto-node" data-step="4">🔧 Refine Requirements</div>
+      <div class="proto-arrow">↩ Loop</div>
+    </div>
+    <div style="text-align:center;margin-top:16px;color:var(--txt-dim);font-size:13px">After customer approval: Design → Implement → Test → Maintain (Iterative Waterfall)</div>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:24px">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <div class="card-title" style="color:var(--green)">✅ Advantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">✅ Best for projects with unclear requirements</li>
+        <li style="padding:4px 0">✅ Customer sees partial product early</li>
+        <li style="padding:4px 0">✅ Missing functionalities identified quickly</li>
+        <li style="padding:4px 0">✅ Higher user satisfaction through evaluation</li>
+      </ul>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red)">
+      <div class="card-title" style="color:var(--red)">❌ Disadvantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">❌ Prototype code is usually thrown away (waste)</li>
+        <li style="padding:4px 0">❌ Req. analysis phase becomes redundant</li>
+        <li style="padding:4px 0">❌ User may lose interest if initial prototype disappoints</li>
+        <li style="padding:4px 0">❌ High construction cost for prototypes</li>
+        <li style="padding:4px 0">❌ Requires extensive customer participation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2.6 — Spiral Model -->
+<section class="section" id="s2-6">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.6</span>
+  <h2 class="section-title">Spiral Model</h2>
+  <p class="section-desc">Proposed by Barry Boehm in 1988. A risk-driven model where each loop represents a phase. Like planning a road trip with risk checkpoints at each city.</p>
+
+  <!-- Spiral SVG -->
+  <div class="card" style="padding:30px">
+    <div class="card-title" style="text-align:center;margin-bottom:8px">🌀 Interactive Spiral Simulator</div>
+    <div style="text-align:center;margin-bottom:16px;font-size:12px;color:var(--txt-dim)">Radius = Cost | Angle = Progress | Each loop = a development phase</div>
+    <div class="spiral-container">
+      <svg id="spiralSvg" viewBox="0 0 500 500" width="100%">
+        <!-- Quadrant Labels -->
+        <text x="100" y="30" fill="#ffb300" font-size="11" font-family="Space Mono" text-anchor="middle">Q1: Determine</text>
+        <text x="100" y="44" fill="#ffb300" font-size="11" font-family="Space Mono" text-anchor="middle">Objectives</text>
+        <text x="400" y="30" fill="#ff5252" font-size="11" font-family="Space Mono" text-anchor="middle">Q2: Identify &amp;</text>
+        <text x="400" y="44" fill="#ff5252" font-size="11" font-family="Space Mono" text-anchor="middle">Resolve Risks</text>
+        <text x="400" y="480" fill="#00e5ff" font-size="11" font-family="Space Mono" text-anchor="middle">Q3: Develop</text>
+        <text x="400" y="494" fill="#00e5ff" font-size="11" font-family="Space Mono" text-anchor="middle">Next Version</text>
+        <text x="100" y="480" fill="#00e676" font-size="11" font-family="Space Mono" text-anchor="middle">Q4: Customer</text>
+        <text x="100" y="494" fill="#00e676" font-size="11" font-family="Space Mono" text-anchor="middle">Evaluation</text>
+        
+        <!-- Quadrant Lines -->
+        <line x1="250" y1="60" x2="250" y2="440" stroke="#ffffff10" stroke-width="1"/>
+        <line x1="60" y1="250" x2="440" y2="250" stroke="#ffffff10" stroke-width="1"/>
+        
+        <!-- Spiral Rings -->
+        <circle cx="250" cy="250" r="60" fill="none" stroke="#00e5ff20" stroke-width="1" stroke-dasharray="4"/>
+        <circle cx="250" cy="250" r="110" fill="none" stroke="#ffb30020" stroke-width="1" stroke-dasharray="4"/>
+        <circle cx="250" cy="250" r="160" fill="none" stroke="#ff525220" stroke-width="1" stroke-dasharray="4"/>
+        
+        <!-- Spiral Path -->
+        <path id="spiralPath" d="" fill="none" stroke="url(#spiralGrad)" stroke-width="2.5" stroke-linecap="round"/>
+        <defs>
+          <linearGradient id="spiralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00e5ff"/>
+            <stop offset="50%" stop-color="#ffb300"/>
+            <stop offset="100%" stop-color="#ff5252"/>
+          </linearGradient>
+        </defs>
+        
+        <!-- Ring labels -->
+        <text x="250" y="184" fill="#888" font-size="9" font-family="Space Mono" text-anchor="middle">Feasibility</text>
+        <text x="250" y="134" fill="#888" font-size="9" font-family="Space Mono" text-anchor="middle">Requirements</text>
+        <text x="250" y="84" fill="#888" font-size="9" font-family="Space Mono" text-anchor="middle">Design & Build</text>
+      </svg>
+    </div>
+    <div class="spiral-controls">
+      <button class="btn btn-outline" onclick="spiralPrev()">← Previous Phase</button>
+      <button class="btn btn-primary" onclick="spiralNext()">Next Phase →</button>
+    </div>
+    <div id="spiralInfo" style="text-align:center;margin-top:12px;font-size:13px;color:var(--txt-dim)">Phase: <span id="spiralPhase">0</span>/3 — Click "Next Phase" to advance the spiral</div>
+    <div style="text-align:center;margin-top:8px">
+      <div style="display:inline-block;background:var(--bg3);border-radius:8px;padding:8px 16px">
+        <span style="font-family:var(--font-mono);font-size:13px">Cost Meter: </span>
+        <span id="spiralCost" style="color:var(--amber);font-family:var(--font-mono)">$0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Spiral as Meta Model -->
+  <div class="card" style="margin-top:24px;border-color:var(--amber-dim)">
+    <div class="card-title" style="color:var(--amber)">🔄 Spiral as Meta Model ("Model of Models")</div>
+    <div class="card-text" style="margin-top:8px">A meta model defines the structure and rules of other models. The Spiral incorporates characteristics of:</div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+      <span style="padding:6px 14px;border-radius:6px;background:#00e5ff10;border:1px solid #00e5ff30;color:var(--cyan);font-size:12px">Single loop = Waterfall</span>
+      <span style="padding:6px 14px;border-radius:6px;background:#ffb30010;border:1px solid #ffb30030;color:var(--amber);font-size:12px">Uses Prototype approach</span>
+      <span style="padding:6px 14px;border-radius:6px;background:#00e67610;border:1px solid #00e67630;color:var(--green);font-size:12px">Iterations = Evolutionary model</span>
+      <span style="padding:6px 14px;border-radius:6px;background:#b388ff10;border:1px solid #b388ff30;color:var(--purple);font-size:12px">Step-wise = Incremental</span>
+    </div>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:24px">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <div class="card-title" style="color:var(--green)">✅ Advantages (6)</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">✅ Risks are analyzed and resolved — more reliable</li>
+        <li style="padding:4px 0">✅ User involvement improves satisfaction</li>
+        <li style="padding:4px 0">✅ Flexible — easily deals with changes</li>
+        <li style="padding:4px 0">✅ New features can be added later</li>
+        <li style="padding:4px 0">✅ Best for complex, large, expensive projects</li>
+        <li style="padding:4px 0">✅ Provides cohesion between stages</li>
+      </ul>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red)">
+      <div class="card-title" style="color:var(--red)">❌ Disadvantages (6)</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">❌ Complex to understand and implement</li>
+        <li style="padding:4px 0">❌ Unsuitable for small/low-risk projects</li>
+        <li style="padding:4px 0">❌ Requires highly skilled risk analysts</li>
+        <li style="padding:4px 0">❌ Higher cost due to iterations</li>
+        <li style="padding:4px 0">❌ Time-consuming evaluations and reviews</li>
+        <li style="padding:4px 0">❌ More documentation needed per spiral</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2.7 — RAD Model -->
+<section class="section" id="s2-7">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.7</span>
+  <h2 class="section-title">RAD Model</h2>
+  <p class="section-desc">Rapid Application Development — proposed by James Martin at IBM in 1991. Delivers fully functional systems in 60-90 day time boxes.</p>
+
+  <div class="card" style="margin-bottom:24px;text-align:center;border-color:var(--amber-dim)">
+    <div style="font-size:48px;font-family:var(--font-mono);color:var(--amber)">60–90</div>
+    <div style="font-size:14px;color:var(--txt-dim)">Day Time Box for development</div>
+  </div>
+
+  <div class="pipeline">
+    <div class="pipeline-node"><div class="p-icon">💼</div><div class="p-name">Business Modeling</div><div class="p-desc">Identify business functions & data flow</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">🗄️</div><div class="p-name">Data Modeling</div><div class="p-desc">Define data objects & relationships</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">⚙️</div><div class="p-name">Process Modeling</div><div class="p-desc">Define data processing flows</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">🏗️</div><div class="p-name">App Generation</div><div class="p-desc">Build with reusable components</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">🧪</div><div class="p-name">Testing & Turnover</div><div class="p-desc">Test & deliver the system</div></div>
+  </div>
+
+  <div class="card-grid card-grid-2" style="margin-top:24px">
+    <div class="card" style="border-left:3px solid var(--green)">
+      <div class="card-title" style="color:var(--green)">✅ Advantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">✅ Extremely short development time & faster delivery</li>
+        <li style="padding:4px 0">✅ Encourages component reusability</li>
+        <li style="padding:4px 0">✅ High customer involvement → better satisfaction</li>
+        <li style="padding:4px 0">✅ Easily adapts to requirement changes</li>
+      </ul>
+    </div>
+    <div class="card" style="border-left:3px solid var(--red)">
+      <div class="card-title" style="color:var(--red)">❌ Disadvantages</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li style="padding:4px 0">❌ Requires highly skilled expert developers</li>
+        <li style="padding:4px 0">❌ Not suitable for high technical risk systems</li>
+        <li style="padding:4px 0">❌ Depends heavily on user availability</li>
+        <li style="padding:4px 0">❌ Requirements must be clear and well-understood</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2.8 — Agile Development -->
+<section class="section" id="s2-8">
+  <span class="section-tag u2-tag">Unit 2 · Section 2.8</span>
+  <h2 class="section-title">Agile Development</h2>
+  <p class="section-desc">Proposed in the mid-1990s. "Agile" means to move quickly. Requirements decomposed into small, incrementally developed parts. Team size: 5-9 people.</p>
+
+  <!-- Kanban Board -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--amber)">🏃 Sprint Board Simulator</h3>
+  <div class="kanban" id="kanbanBoard">
+    <div class="kanban-col" id="kanbanBacklog">
+      <div class="kanban-header">📋 Backlog</div>
+      <div class="kanban-card" draggable="true" id="story1">📌 User Login System</div>
+      <div class="kanban-card" draggable="true" id="story2">📌 Dashboard UI</div>
+      <div class="kanban-card" draggable="true" id="story3">📌 Payment Integration</div>
+      <div class="kanban-card" draggable="true" id="story4">📌 Email Notifications</div>
+      <div class="kanban-card" draggable="true" id="story5">📌 Report Generation</div>
+    </div>
+    <div class="kanban-col" id="kanbanProgress"><div class="kanban-header">🔄 In Progress</div></div>
+    <div class="kanban-col" id="kanbanDone"><div class="kanban-header">✅ Done</div></div>
+  </div>
+  <div style="text-align:center"><button class="btn btn-primary" onclick="autoSprint()">⚡ Auto Sprint</button></div>
+
+  <!-- Four Core Values -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">💎 Four Core Values of Agile</h3>
+  <div class="card-grid card-grid-2">
+    <div class="card"><div style="text-decoration:line-through;color:var(--red);font-size:13px;margin-bottom:6px">Process & Tools</div><div style="font-size:15px;font-weight:600;color:var(--cyan)">→ Individuals & Interactions</div><div class="card-text" style="margin-top:8px">Higher importance to people and communication than strictly following processes.</div></div>
+    <div class="card"><div style="text-decoration:line-through;color:var(--red);font-size:13px;margin-bottom:6px">Comprehensive Documentation</div><div style="font-size:15px;font-weight:600;color:var(--cyan)">→ Working Software</div><div class="card-text" style="margin-top:8px">Agile prioritizes delivering usable software that provides value to the customer.</div></div>
+    <div class="card"><div style="text-decoration:line-through;color:var(--red);font-size:13px;margin-bottom:6px">Contract Negotiation</div><div style="font-size:15px;font-weight:600;color:var(--cyan)">→ Customer Collaboration</div><div class="card-text" style="margin-top:8px">Customer treated as a teammate. Continuous involvement throughout development.</div></div>
+    <div class="card"><div style="text-decoration:line-through;color:var(--red);font-size:13px;margin-bottom:6px">Following a Plan</div><div style="font-size:15px;font-weight:600;color:var(--cyan)">→ Responding to Change</div><div class="card-text" style="margin-top:8px">Adaptability to changing requirements based on feedback and market changes.</div></div>
+  </div>
+
+  <!-- 12 Agile Principles -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">📜 12 Agile Principles</h3>
+  <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">01</div><div class="card-title" style="font-size:13px">Satisfy Customer</div><div class="card-text" style="font-size:12px">Early and continuous delivery of valuable software</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">02</div><div class="card-title" style="font-size:13px">Adapt Changes</div><div class="card-text" style="font-size:12px">Welcome changing requirements, even late in development</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">03</div><div class="card-title" style="font-size:13px">Frequent Delivery</div><div class="card-text" style="font-size:12px">Deliver working software every couple of weeks to months</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">04</div><div class="card-title" style="font-size:13px">Work Together</div><div class="card-text" style="font-size:12px">Business and developers must collaborate daily</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">05</div><div class="card-title" style="font-size:13px">Motivated Teams</div><div class="card-text" style="font-size:12px">Support and trust motivated individuals</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">06</div><div class="card-title" style="font-size:13px">Face-to-Face</div><div class="card-text" style="font-size:12px">Most efficient method of conveying information</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">07</div><div class="card-title" style="font-size:13px">Working Software</div><div class="card-text" style="font-size:12px">Primary measure of progress</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">08</div><div class="card-title" style="font-size:13px">Sustainable Pace</div><div class="card-text" style="font-size:12px">Maintain constant development pace indefinitely</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">09</div><div class="card-title" style="font-size:13px">Technical Excellence</div><div class="card-text" style="font-size:12px">Continuous attention to good design enhances agility</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">10</div><div class="card-title" style="font-size:13px">Simplicity</div><div class="card-text" style="font-size:12px">Maximize work not done — avoid unnecessary features</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">11</div><div class="card-title" style="font-size:13px">Self-Organizing</div><div class="card-text" style="font-size:12px">Best designs emerge from self-organizing teams</div></div>
+    <div class="card"><div style="font-size:28px;font-family:var(--font-mono);color:var(--amber);margin-bottom:4px">12</div><div class="card-title" style="font-size:13px">Regular Reflection</div><div class="card-text" style="font-size:12px">Team reflects and adjusts behavior at regular intervals</div></div>
+  </div>
+
+  <!-- Comparison Table -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--amber)">⚔️ Traditional vs Agile</h3>
+  <table class="comp-table">
+    <thead><tr><th>Aspect</th><th style="color:#ff5252">Traditional</th><th style="color:var(--cyan)">Agile</th></tr></thead>
+    <tbody>
+      <tr><td>Orientation</td><td class="cell-trad">Process oriented</td><td class="cell-agile">People oriented</td></tr>
+      <tr><td>Flexibility</td><td class="cell-trad">Less flexible</td><td class="cell-agile">More flexible</td></tr>
+      <tr><td>Management</td><td class="cell-trad">Command-and-control</td><td class="cell-agile">Leadership & collaboration</td></tr>
+      <tr><td>Approach</td><td class="cell-trad">Waterfall, spiral, prototype</td><td class="cell-agile">Evolutionary approach</td></tr>
+      <tr><td>Documentation</td><td class="cell-trad">More focus on documentation</td><td class="cell-agile">Less focus on documentation</td></tr>
+      <tr><td>Planning</td><td class="cell-trad">Longer, rigid phases</td><td class="cell-agile">Short sprints, highly adjustable</td></tr>
+      <tr><td>Customer</td><td class="cell-trad">Not continuously involved</td><td class="cell-agile">Continuous involvement</td></tr>
+      <tr><td>Requirements</td><td class="cell-trad">Clear initial requirements</td><td class="cell-agile">Creative, innovative, unclear</td></tr>
+      <tr><td>Teams</td><td class="cell-trad">Hierarchically organized</td><td class="cell-agile">Self-organised</td></tr>
+      <tr><td>Scale</td><td class="cell-trad">Better for small scale</td><td class="cell-agile">Better for large scale</td></tr>
+      <tr><td>Testing</td><td class="cell-trad">Sequential (post-development)</td><td class="cell-agile">Concurrent with development</td></tr>
+      <tr><td>Security</td><td class="cell-trad">Lower security</td><td class="cell-agile">Higher security</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- UNIT 2 QUIZ -->
+<section class="section" id="quiz2">
+  <span class="section-tag u2-tag">Unit 2 · Assessment</span>
+  <h2 class="section-title">Unit 2 Quiz &amp; Flashcards</h2>
+  
+  <div class="quiz-container" id="quiz2Container">
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">1. Who proposed the Spiral Model and when?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) James Martin in 1991</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Barry Boehm in 1988</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Royce in 1970</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Kent Beck in 1999</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="4">
+      <div class="quiz-q-text">2. In the Spiral Model, the radius represents:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Time</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Quality</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Risk</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Cost</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="3">
+      <div class="quiz-q-text">3. RAD Model delivers functional systems within:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) 30-45 days</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) 120-180 days</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) 60-90 days</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) 90-120 days</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="1">
+      <div class="quiz-q-text">4. The recommended Agile team size is:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) 5-9 people</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) 10-15 people</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) 3-5 people</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) 15-20 people</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">5. "Phase containment of errors" is a concept in:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Prototype Model</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Iterative Waterfall Model</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Spiral Model</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) RAD Model</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="margin-top:16px" onclick="submitQuiz('quiz2Container')">Submit Quiz</button>
+    <div class="quiz-score" id="quiz2Score"></div>
+  </div>
+
+  <h3 style="margin-top:40px;font-size:16px;color:var(--amber)">📇 Flashcards</h3>
+  <div class="flashcard-container">
+    <div class="flashcard" id="flashcard2" onclick="this.classList.toggle('flipped')">
+      <div class="flashcard-inner">
+        <div class="flashcard-front">
+          <div style="font-size:11px;color:var(--txt-dim);margin-bottom:12px">FLASHCARD <span id="fc2Num">1</span> / <span id="fc2Total">5</span></div>
+          <div id="fc2Question" style="font-family:var(--font-mono);font-size:16px;color:var(--txt-bright)"></div>
+          <div style="font-size:11px;color:var(--txt-dim);margin-top:20px">Click to reveal answer</div>
+        </div>
+        <div class="flashcard-back">
+          <div id="fc2Answer" style="font-size:15px;color:var(--txt)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flashcard-nav">
+    <button class="btn btn-outline" onclick="prevFlashcard(2)">← Previous</button>
+    <button class="btn btn-primary" onclick="nextFlashcard(2)">Next →</button>
+  </div>
+</section>

@@ -1,0 +1,514 @@
+
+<!-- ==================== UNIT 1 ==================== -->
+
+<!-- SECTION 1.1 — What is Software? -->
+<section class="section" id="s1-1">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.1</span>
+  <h2 class="section-title">What is Software?</h2>
+  <p class="section-desc">Understanding the fundamental definition and nature of software from two authoritative perspectives.</p>
+  
+  <div class="card-grid card-grid-2">
+    <div class="card card-cyan">
+      <div class="card-icon" style="background:#00e5ff15;color:var(--cyan)">📘</div>
+      <div class="card-title">Pressman's Definition</div>
+      <div class="card-text">According to Roger S. Pressman, software consists of three components:</div>
+      <div style="margin-top:16px;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:center;gap:10px"><span style="font-size:22px">⌨️</span><div><strong style="color:var(--cyan)">Instructions</strong><br><span class="card-text">Computer programs that when executed provide desired features, function, and performance</span></div></div>
+        <div style="display:flex;align-items:center;gap:10px"><span style="font-size:22px">🗄️</span><div><strong style="color:var(--cyan)">Data Structures</strong><br><span class="card-text">Enable programs to adequately manipulate information</span></div></div>
+        <div style="display:flex;align-items:center;gap:10px"><span style="font-size:22px">📄</span><div><strong style="color:var(--cyan)">Documents</strong><br><span class="card-text">Descriptive information in both hard copy and virtual forms (e.g., User manuals, device manuals)</span></div></div>
+      </div>
+    </div>
+    <div class="card card-amber">
+      <div class="card-icon" style="background:#ffb30015;color:var(--amber)">🏛️</div>
+      <div class="card-title">IEEE Definition</div>
+      <div class="card-text">Software is a <em>"Collection of computer programs, procedures, rules, associated documents and concerned data with the operation of data processing system."</em></div>
+      <div class="card-text" style="margin-top:12px">It also includes representations of pictures, video and audio information. Software tells a computer <strong>what to do</strong>, <strong>how to do it</strong>, and <strong>in what order</strong>.</div>
+      <div style="margin-top:20px;padding:12px;background:var(--bg3);border-radius:8px;border-left:3px solid var(--amber)">
+        <div class="card-text">Software is created through <strong>software development</strong> — writing, testing and maintaining programs using languages like Java, Python, C++ etc.</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="card" style="margin-top:24px;text-align:center;border-color:var(--red);border-style:dashed">
+    <span style="font-size:28px">⚡</span>
+    <div class="card-title" style="color:var(--red)">Key Distinction: Software ≠ Hardware</div>
+    <div class="card-text">Software is intangible (logical), developed/engineered, doesn't wear out, and can be easily copied. Hardware is physical, manufactured, wears out over time, and requires assembly of parts.</div>
+  </div>
+</section>
+
+<!-- SECTION 1.2 — Software Characteristics -->
+<section class="section" id="s1-2">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.2</span>
+  <h2 class="section-title">Software Characteristics</h2>
+  <p class="section-desc">Three core traits that distinguish software from hardware, including the famous "bathtub curve" comparison.</p>
+  
+  <!-- Bathtub Curve SVG -->
+  <div class="card" style="padding:30px">
+    <div class="card-title" style="text-align:center;margin-bottom:20px">📉 The Bathtub Curve vs Software Failure Curve</div>
+    <svg id="bathtubSvg" width="100%" viewBox="0 0 700 320" style="max-width:700px;margin:0 auto;display:block">
+      <!-- Grid -->
+      <line x1="60" y1="260" x2="660" y2="260" stroke="#ffffff15" stroke-width="1"/>
+      <line x1="60" y1="260" x2="60" y2="30" stroke="#ffffff15" stroke-width="1"/>
+      <text x="30" y="150" fill="#888" font-size="11" font-family="IBM Plex Sans" transform="rotate(-90,30,150)" text-anchor="middle">Failure Rate</text>
+      <text x="360" y="290" fill="#888" font-size="11" font-family="IBM Plex Sans" text-anchor="middle">Time →</text>
+      
+      <!-- Hardware Bathtub Curve (red) -->
+      <path id="hwCurve" d="M 70,80 Q 120,60 160,200 Q 200,250 350,250 Q 500,250 540,200 Q 580,60 640,80" fill="none" stroke="#ff5252" stroke-width="2.5" stroke-dasharray="1000" stroke-dashoffset="1000" opacity="0.8"/>
+      
+      <!-- Software Idealized Curve (cyan) -->
+      <path id="swIdealCurve" d="M 70,100 Q 100,110 150,220 Q 180,250 250,250 L 640,250" fill="none" stroke="#00e5ff" stroke-width="2.5" stroke-dasharray="1000" stroke-dashoffset="1000" opacity="0.8"/>
+      
+      <!-- Software Actual Curve (amber) -->
+      <path id="swActualCurve" d="M 70,100 Q 100,110 150,220 Q 180,242 230,245 L 280,245 Q 290,180 310,180 Q 320,245 350,245 L 400,248 Q 410,160 430,160 Q 440,248 460,248 L 510,250 Q 520,140 540,140 Q 550,250 570,250 L 640,252" fill="none" stroke="#ffb300" stroke-width="2.5" stroke-dasharray="1500" stroke-dashoffset="1500" opacity="0.8"/>
+      
+      <!-- Legend -->
+      <line x1="420" y1="20" x2="450" y2="20" stroke="#ff5252" stroke-width="2.5"/>
+      <text x="455" y="24" fill="#ff5252" font-size="11" font-family="IBM Plex Sans">Hardware Bathtub Curve</text>
+      <line x1="420" y1="40" x2="450" y2="40" stroke="#00e5ff" stroke-width="2.5"/>
+      <text x="455" y="44" fill="#00e5ff" font-size="11" font-family="IBM Plex Sans">Software Idealized Curve</text>
+      <line x1="420" y1="60" x2="450" y2="60" stroke="#ffb300" stroke-width="2.5"/>
+      <text x="455" y="64" fill="#ffb300" font-size="11" font-family="IBM Plex Sans">Software Actual Curve</text>
+      
+      <!-- Region Labels (tooltips simulated) -->
+      <g class="curve-label" style="cursor:pointer">
+        <rect x="75" y="60" width="90" height="22" rx="4" fill="#ffffff10" stroke="#ffffff15"/>
+        <text x="120" y="75" text-anchor="middle" fill="#ff5252" font-size="9" font-family="Space Mono">Infant Mortality</text>
+      </g>
+      <g class="curve-label" style="cursor:pointer">
+        <rect x="280" y="230" width="80" height="22" rx="4" fill="#ffffff10" stroke="#ffffff15"/>
+        <text x="320" y="245" text-anchor="middle" fill="#888" font-size="9" font-family="Space Mono">Stable Phase</text>
+      </g>
+      <g class="curve-label" style="cursor:pointer">
+        <rect x="550" y="60" width="70" height="22" rx="4" fill="#ffffff10" stroke="#ffffff15"/>
+        <text x="585" y="75" text-anchor="middle" fill="#ff5252" font-size="9" font-family="Space Mono">Wear Out</text>
+      </g>
+      <g class="curve-label" style="cursor:pointer">
+        <rect x="370" y="135" width="105" height="22" rx="4" fill="#ffffff10" stroke="#ffffff15"/>
+        <text x="422" y="150" text-anchor="middle" fill="#ffb300" font-size="9" font-family="Space Mono">Maintenance Spikes</text>
+      </g>
+    </svg>
+  </div>
+  
+  <!-- Characteristic Cards -->
+  <div class="card-grid card-grid-3" style="margin-top:24px">
+    <!-- Flip Card 1 -->
+    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+      <div class="flip-inner">
+        <div class="flip-front card-cyan" style="border:1px solid #00e5ff20">
+          <div style="font-size:32px;margin-bottom:12px">🔧</div>
+          <div class="card-title">Engineered, Not Manufactured</div>
+          <div class="card-text">Software is developed/engineered, unlike hardware that is assembled from raw materials.</div>
+          <div class="flip-hint">Click to compare ↻</div>
+        </div>
+        <div class="flip-back">
+          <div class="card-title" style="color:var(--cyan)">S/W vs H/W Comparison</div>
+          <div class="card-text"><strong>Software:</strong> Easy to modify, virtually free to copy, no assembly needed, no raw materials.</div>
+          <div class="card-text" style="margin-top:8px"><strong>Hardware:</strong> Requires physical assembly, expensive to copy, uses raw materials, modification is hard.</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Flip Card 2 -->
+    <div class="flip-card" onclick="this.classList.toggle('flipped')">
+      <div class="flip-inner">
+        <div class="flip-front card-amber" style="border:1px solid #ffb30020">
+          <div style="font-size:32px;margin-bottom:12px">📈</div>
+          <div class="card-title">Doesn't Wear Out, But Deteriorates</div>
+          <div class="card-text">Software has no dust, vibration, or temperature damage. But it degrades through changes and maintenance.</div>
+          <div class="flip-hint">Click to see why ↻</div>
+        </div>
+        <div class="flip-back">
+          <div class="card-title" style="color:var(--amber)">Deterioration Explained</div>
+          <div class="card-text">Like a recipe modified badly over time — each change introduces side effects. The "actual curve" shows spikes at each maintenance event. Software may eventually be retired when new requirements outgrow the original design.</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Card 3 - Animated blocks -->
+    <div class="card card-cyan">
+      <div style="font-size:32px;margin-bottom:12px">🧩</div>
+      <div class="card-title">Custom Built + Reusable</div>
+      <div class="card-text">Software is flexible for custom building. Industries are moving toward component-based assembly with reusable codes, modules, and logical components.</div>
+      <div style="margin-top:16px;display:flex;gap:4px;flex-wrap:wrap" id="modularBlocks">
+        <div style="width:40px;height:40px;background:#00e5ff20;border:1px solid #00e5ff40;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;animation:fadeUp .5s ease .1s both">📦</div>
+        <div style="width:40px;height:40px;background:#ffb30020;border:1px solid #ffb30040;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;animation:fadeUp .5s ease .3s both">📦</div>
+        <div style="width:40px;height:40px;background:#00e67620;border:1px solid #00e67640;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;animation:fadeUp .5s ease .5s both">📦</div>
+        <div style="width:40px;height:40px;background:#b388ff20;border:1px solid #b388ff40;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;animation:fadeUp .5s ease .7s both">📦</div>
+        <div style="font-size:20px;display:flex;align-items:center">→</div>
+        <div style="width:50px;height:50px;background:linear-gradient(135deg,#00e5ff20,#ffb30020);border:2px solid #00e5ff40;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:18px;animation:fadeUp .5s ease 1s both">🏗️</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 1.3 — Software Application Domains -->
+<section class="section" id="s1-3">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.3</span>
+  <h2 class="section-title">Software Application Domains</h2>
+  <p class="section-desc">Seven major categories where software is applied, each serving unique purposes.</p>
+  
+  <div class="hex-grid" id="hexGrid">
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(0)" data-idx="0">
+      <div class="hex-icon">⌨️</div>
+      <div class="hex-label">System S/W</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(1)" data-idx="1">
+      <div class="hex-icon">🖥️</div>
+      <div class="hex-label">Application</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(2)" data-idx="2">
+      <div class="hex-icon">🔬</div>
+      <div class="hex-label">Engineering</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(3)" data-idx="3">
+      <div class="hex-icon">🔌</div>
+      <div class="hex-label">Embedded</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(4)" data-idx="4">
+      <div class="hex-icon">🌐</div>
+      <div class="hex-label">Web Apps</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(5)" data-idx="5">
+      <div class="hex-icon">📦</div>
+      <div class="hex-label">Product Line</div>
+    </div>
+    <div class="hex-item" style="background:linear-gradient(135deg,#1a2233,#0d1520)" onclick="showHexDetail(6)" data-idx="6">
+      <div class="hex-icon">🧠</div>
+      <div class="hex-label">AI Software</div>
+    </div>
+  </div>
+  <div id="hexDetailPanel" class="hex-detail"></div>
+</section>
+
+<!-- SECTION 1.4 — Web App Characteristics -->
+<section class="section" id="s1-4">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.4</span>
+  <h2 class="section-title">Web Application Characteristics</h2>
+  <p class="section-desc">Nine essential traits that define modern web-based applications.</p>
+  
+  <div id="webAppChecklist" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px">
+    <div class="checklist-item"><span class="checklist-icon">🌐</span><div><strong>Network Intensiveness</strong><br><span class="card-text">Resides on a network, serves diverse clients (Internet/Intranet)</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">⏰</span><div><strong>Availability</strong><br><span class="card-text">Users demand 24/7/365 access</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">📊</span><div><strong>Data Driven</strong><br><span class="card-text">Presents text, graphics, audio, video via hypermedia and databases</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">⚡</span><div><strong>Performance</strong><br><span class="card-text">Minimum delay in response, or users leave</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">📈</span><div><strong>Unpredictable Load</strong><br><span class="card-text">Users can vary from 100 on Monday to 10,000 on Thursday</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">👥</span><div><strong>Concurrency</strong><br><span class="card-text">Large number of simultaneous users with varying patterns</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">🎨</span><div><strong>Content Sensitive</strong><br><span class="card-text">Quality and aesthetic content determines WebApp quality</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">🔒</span><div><strong>Security</strong><br><span class="card-text">Strong security for protecting sensitive content and data transmission</span></div></div>
+    <div class="checklist-item"><span class="checklist-icon">📱</span><div><strong>Responsive</strong><br><span class="card-text">Must respond properly with any browser or device</span></div></div>
+  </div>
+  
+  <!-- WebApp Health Dashboard -->
+  <div class="card" style="margin-top:30px">
+    <div class="card-title" style="text-align:center;margin-bottom:20px">🖥️ WebApp Health Dashboard (Interactive)</div>
+    <div class="webapp-dashboard">
+      <div class="dial">
+        <div class="dial-ring"><div class="dial-value" id="availDial">99%</div></div>
+        <div class="dial-label">Availability</div>
+        <div class="slider-group"><input type="range" min="0" max="100" value="99" oninput="updateDashboard()"></div>
+      </div>
+      <div class="dial">
+        <div class="dial-ring" style="--c:var(--amber)"><div class="dial-value" id="respDial">120ms</div></div>
+        <div class="dial-label">Response Time</div>
+        <div class="slider-group"><input type="range" min="10" max="2000" value="120" oninput="updateDashboard()"></div>
+      </div>
+      <div class="dial">
+        <div class="dial-ring"><div class="dial-value" id="loadDial">45%</div></div>
+        <div class="dial-label">Server Load</div>
+        <div class="slider-group"><input type="range" min="0" max="100" value="45" oninput="updateDashboard()"></div>
+      </div>
+      <div class="dial">
+        <div class="dial-ring"><div class="dial-value" id="secDial">A+</div></div>
+        <div class="dial-label">Security Score</div>
+        <div class="slider-group"><input type="range" min="0" max="4" value="4" oninput="updateDashboard()"></div>
+      </div>
+    </div>
+    <div class="status-indicator" id="dashStatus" style="background:#00e67615;color:var(--green)">✅ System Status: Excellent — All metrics within optimal range</div>
+  </div>
+</section>
+
+<!-- SECTION 1.5 — Software Engineering: Layered Technology -->
+<section class="section" id="s1-5">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.5</span>
+  <h2 class="section-title">Software Engineering: Layered Technology</h2>
+  <p class="section-desc">IEEE: "Software Engineering is the application of a systematic, disciplined and quantifiable approach to the development, operation, and maintenance of software."</p>
+  
+  <div class="card" style="text-align:center;border-color:var(--cyan-dim);margin-bottom:30px;padding:20px">
+    <div style="font-family:var(--font-mono);font-size:13px;color:var(--cyan)">📐 IEEE Definition of Software Engineering</div>
+    <div style="font-size:15px;margin-top:8px;font-style:italic;color:var(--txt)">"The application of a systematic, disciplined and quantifiable approach to the development, operation, and maintenance of software."</div>
+  </div>
+  
+  <div class="layer-stack">
+    <div class="layer-item" onclick="toggleLayer('tools')" style="width:160px;height:60px;background:#b388ff15;border-color:#b388ff40;color:#b388ff;border-radius:8px;z-index:4">🔧 Tools</div>
+    <div class="layer-item" onclick="toggleLayer('methods')" style="width:220px;height:60px;background:#00e67615;border-color:#00e67640;color:#00e676;border-radius:8px;margin-top:-4px;z-index:3">📐 Methods</div>
+    <div class="layer-item" onclick="toggleLayer('process')" style="width:280px;height:60px;background:#00e5ff15;border-color:#00e5ff40;color:#00e5ff;border-radius:8px;margin-top:-4px;z-index:2">⚙️ Process</div>
+    <div class="layer-item" onclick="toggleLayer('quality')" style="width:340px;height:60px;background:#ffb30015;border-color:#ffb30040;color:#ffb300;border-radius:8px;margin-top:-4px;z-index:1">🏆 A Quality Focus</div>
+  </div>
+  
+  <div id="layer-tools" class="layer-detail">
+    <h4 style="color:#b388ff">🔧 Tools Layer</h4>
+    <p class="card-text" style="margin-top:8px">Provides support using automated or semi-automated tools. CASE (Computer-Aided Software Engineering) integrates tools so information from one can be used by another. Tools are combined and interrelated to support entire development.</p>
+  </div>
+  <div id="layer-methods" class="layer-detail">
+    <h4 style="color:#00e676">📐 Methods Layer</h4>
+    <p class="card-text" style="margin-top:8px">Provides technical knowledge — describes "how-to" build software. Encompasses communication, requirements analysis, design modeling, program construction, and testing.</p>
+  </div>
+  <div id="layer-process" class="layer-detail">
+    <h4 style="color:#00e5ff">⚙️ Process Layer</h4>
+    <p class="card-text" style="margin-top:8px">The foundation layer. A set of ordered activities producing desired results. Defines framework for effective delivery: Communication → Planning → Modeling → Construction → Deployment.</p>
+  </div>
+  <div id="layer-quality" class="layer-detail">
+    <h4 style="color:#ffb300">🏆 Quality Focus Layer</h4>
+    <p class="card-text" style="margin-top:8px">The bedrock supporting SE. Focuses on quality products meeting requirement specs. Every organization should maintain Total Quality Management (TQM). This layer supports all of software engineering.</p>
+  </div>
+</section>
+
+<!-- SECTION 1.6 — Software Myths -->
+<section class="section" id="s1-6">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.6</span>
+  <h2 class="section-title">Software Myths</h2>
+  <p class="section-desc">False beliefs about software development that can negatively impact processes and outcomes. Click each myth to reveal the reality.</p>
+  
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--txt-bright)">👔 Management Myths</h3>
+  <div class="card-grid card-grid-3" style="margin-bottom:30px">
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"We already have standards and procedures manuals; that is sufficient."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">Having documentation isn't enough. Standards are often ignored because they're outdated or incomplete. Effective development requires: skilled personnel, proper tools, defined process models, and continuous monitoring.</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"If we are behind schedule, adding more programmers will catch us up."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text"><strong>Adding people to a late software project makes it later.</strong> New people need training. More people = more communication overhead and integration challenges. (Brooks's Law)</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"If we outsource the project, the problem is solved."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">You cannot outsource the responsibility for the final product. Outsourcing doesn't eliminate requirement clarification and quality assurance needs.</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--txt-bright)">🧑‍💼 Customer Myths</h3>
+  <div class="card-grid card-grid-2" style="margin-bottom:30px">
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"A general statement of objectives is sufficient to begin writing programs — we can fill in details later."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">A vague problem statement is the major cause of software failure. Unambiguous requirements require effective and continuous communication between customer and developer.</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"Software is flexible, changes can be easily accommodated at any time."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">The <strong>cost of change increases exponentially</strong> over time. Early change = erasing a line on a diagram (cheap). Late change = rewriting code, re-testing, updating documentation (expensive).</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--txt-bright)">👨‍💻 Developer Myths</h3>
+  <div class="card-grid card-grid-2">
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"Once we write the program and get it to work, our job is done."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">60-80% of all effort is expended <strong>after</strong> delivery (maintenance). Development is only one phase of the lifecycle.</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"The only deliverable for a successful project is the working program."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">A working program is just one part of a software configuration that includes requirements, design models, test cases, and user documentation.</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"Until I get the program 'running', I have no way of assessing its quality."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">Technical Reviews (peer reviews) of design documents can find errors <strong>much cheaper</strong> than testing. Quality can be assessed before writing any code.</div>
+      </div>
+    </div>
+    <div class="myth-card card" onclick="this.classList.toggle('open')">
+      <div class="myth-badge">🔴 MYTH</div>
+      <div class="card-text">"Software engineering creates too much paperwork and slows us down."</div>
+      <div class="myth-reality" style="margin-top:12px">
+        <div class="reality-badge">🟢 REALITY</div>
+        <div class="card-text">SE is about creating quality products, not documents. Better quality → reduced rework → <strong>faster delivery times</strong>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 1.7 — Framework Activities + Umbrella Activities -->
+<section class="section" id="s1-7">
+  <span class="section-tag u1-tag">Unit 1 · Section 1.7</span>
+  <h2 class="section-title">Framework Activities &amp; Umbrella Activities</h2>
+  <p class="section-desc">Six framework activities applicable to all projects, and eight umbrella activities that span the entire process.</p>
+
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--cyan)">⚙️ Generic Framework Activities</h3>
+  <div class="pipeline" id="frameworkPipeline">
+    <div class="pipeline-node" onclick="togglePipeDetail(this,0)">
+      <div class="p-icon">💬</div>
+      <div class="p-name">Communication</div>
+      <div class="p-desc">Understand stakeholder needs</div>
+    </div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" onclick="togglePipeDetail(this,1)">
+      <div class="p-icon">📋</div>
+      <div class="p-name">Planning</div>
+      <div class="p-desc">Create roadmap</div>
+    </div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" onclick="togglePipeDetail(this,2)">
+      <div class="p-icon">📐</div>
+      <div class="p-name">Modeling</div>
+      <div class="p-desc">Create blueprints</div>
+    </div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" onclick="togglePipeDetail(this,3)">
+      <div class="p-icon">🏗️</div>
+      <div class="p-name">Construction</div>
+      <div class="p-desc">Build & test code</div>
+    </div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" onclick="togglePipeDetail(this,4)">
+      <div class="p-icon">🚀</div>
+      <div class="p-name">Deployment</div>
+      <div class="p-desc">Deliver & evaluate</div>
+    </div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" onclick="togglePipeDetail(this,5)">
+      <div class="p-icon">🔧</div>
+      <div class="p-name">Maintenance</div>
+      <div class="p-desc">Fix & improve</div>
+    </div>
+  </div>
+  <div id="pipeDetail" class="card" style="display:none;margin-top:16px;border-color:var(--cyan-dim)"></div>
+
+  <!-- Umbrella Activities -->
+  <h3 style="font-size:16px;margin:40px 0 16px;color:var(--cyan)">☂️ Umbrella Activities</h3>
+  <p class="card-text" style="margin-bottom:20px">These non-SDLC activities span the entire project, helping manage and control progress, quality, change, and risk.</p>
+  
+  <div class="umbrella-container">
+    <svg viewBox="0 0 400 220" width="100%">
+      <!-- Umbrella handle -->
+      <line x1="200" y1="180" x2="200" y2="210" stroke="#888" stroke-width="3"/>
+      <path d="M 200,210 Q 200,225 210,225 Q 220,225 220,215" fill="none" stroke="#888" stroke-width="3"/>
+      <!-- Umbrella top -->
+      <path d="M 40,180 Q 200,0 360,180" fill="#00e5ff10" stroke="#00e5ff" stroke-width="2"/>
+      <!-- Ribs -->
+      <line x1="200" y1="40" x2="60" y2="175" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="0"/>
+      <line x1="200" y1="40" x2="100" y2="170" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="1"/>
+      <line x1="200" y1="40" x2="140" y2="168" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="2"/>
+      <line x1="200" y1="40" x2="180" y2="166" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="3"/>
+      <line x1="200" y1="40" x2="220" y2="166" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="4"/>
+      <line x1="200" y1="40" x2="260" y2="168" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="5"/>
+      <line x1="200" y1="40" x2="300" y2="170" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="6"/>
+      <line x1="200" y1="40" x2="340" y2="175" stroke="#00e5ff40" stroke-width="1" class="umbrella-rib" data-rib="7"/>
+      <!-- Labels -->
+      <text x="45" y="192" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="0">Tracking</text>
+      <text x="82" y="188" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="1">FTR</text>
+      <text x="122" y="186" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="2">SQA</text>
+      <text x="162" y="184" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="3">SCM</text>
+      <text x="210" y="184" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="4">Work Prod</text>
+      <text x="252" y="186" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="5">Reuse</text>
+      <text x="287" y="188" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="6">Measure</text>
+      <text x="322" y="192" fill="#00e5ff" font-size="7.5" font-family="Space Mono" cursor="pointer" class="umbrella-rib" data-rib="7">Risk Mgmt</text>
+    </svg>
+  </div>
+  <div class="umbrella-desc" id="umbrellaDesc">Hover over any rib of the umbrella to learn about that activity.</div>
+
+  <!-- Unit 1 Quiz -->
+</section>
+
+<!-- UNIT 1 QUIZ -->
+<section class="section" id="quiz1">
+  <span class="section-tag u1-tag">Unit 1 · Assessment</span>
+  <h2 class="section-title">Unit 1 Quiz &amp; Flashcards</h2>
+  
+  <div class="quiz-container" id="quiz1Container">
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">1. According to Pressman, software consists of which three components?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Code, Testing, Deployment</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Instructions, Data Structures, Documents</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Hardware, Software, Network</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Design, Code, Maintenance</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="3">
+      <div class="quiz-q-text">2. What happens when you add more programmers to a late software project?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) The project finishes on time</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Quality improves significantly</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) The project becomes even later (Brooks's Law)</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Cost decreases proportionally</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="1">
+      <div class="quiz-q-text">3. Which is NOT a software characteristic?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Software wears out over time like hardware</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Software is engineered, not manufactured</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Software is custom built</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Software deteriorates due to change</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="4">
+      <div class="quiz-q-text">4. How many umbrella activities are there in software engineering?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) 5</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) 6</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) 7</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) 8</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">5. The foundation layer of software engineering is:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Tools</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) A Quality Focus</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Process</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Methods</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="margin-top:16px" onclick="submitQuiz('quiz1Container')">Submit Quiz</button>
+    <div class="quiz-score" id="quiz1Score"></div>
+  </div>
+
+  <!-- Flashcards -->
+  <h3 style="margin-top:40px;font-size:16px;color:var(--cyan)">📇 Flashcards</h3>
+  <div class="flashcard-container">
+    <div class="flashcard" id="flashcard1" onclick="this.classList.toggle('flipped')">
+      <div class="flashcard-inner">
+        <div class="flashcard-front">
+          <div style="font-size:11px;color:var(--txt-dim);margin-bottom:12px">FLASHCARD <span id="fc1Num">1</span> / <span id="fc1Total">5</span></div>
+          <div id="fc1Question" style="font-family:var(--font-mono);font-size:16px;color:var(--txt-bright)"></div>
+          <div style="font-size:11px;color:var(--txt-dim);margin-top:20px">Click to reveal answer</div>
+        </div>
+        <div class="flashcard-back">
+          <div id="fc1Answer" style="font-size:15px;color:var(--txt)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flashcard-nav">
+    <button class="btn btn-outline" onclick="prevFlashcard(1)">← Previous</button>
+    <button class="btn btn-primary" onclick="nextFlashcard(1)">Next →</button>
+  </div>
+</section>

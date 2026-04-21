@@ -1,0 +1,575 @@
+
+<!-- ==================== CONNECTIONS ==================== -->
+<section class="section" id="connections">
+  <span class="section-tag u1-tag" style="background:#ffffff08;border-color:#ffffff15;color:var(--txt-dim)">Cross-Unit</span>
+  <h2 class="section-title">🔗 Connections Between Topics</h2>
+  <p class="section-desc">Understanding how concepts across all three units relate to each other.</p>
+
+  <div class="connections-grid">
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">SRS ↔ Waterfall Model</div>
+      <div class="card-text">The SRS document (Unit 3) is produced during the <strong>Requirement Analysis</strong> phase of the Waterfall Model (Unit 2). It serves as the contract for all subsequent development phases.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Framework Activities ↔ SDLC Models</div>
+      <div class="card-text">The 6 framework activities from Unit 1 (Communication → Maintenance) map directly to the phases in SDLC models in Unit 2. Each model organizes these activities differently.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Prototyping ↔ Requirement Gathering</div>
+      <div class="card-text">Prototyping appears in both Unit 2 (as a full model) and Unit 3 (as a requirement gathering technique). The prototype helps clarify unclear requirements before building the real system.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Customer Myths ↔ SRS Importance</div>
+      <div class="card-text">The customer myth "fill in details later" (Unit 1) directly explains why SRS (Unit 3) is so critical — vague requirements cause project failures.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Maintenance Types ↔ Software Deterioration</div>
+      <div class="card-text">The "software doesn't wear out but deteriorates" characteristic (Unit 1) explains why 4 types of maintenance (Unit 2) are needed — each maintenance spike in the actual curve represents corrective, perfective, adaptive, or preventive work.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Agile Values ↔ Developer Myths</div>
+      <div class="card-text">Agile's focus on "Working Software over Documentation" (Unit 2) relates to busting the developer myth that "the only deliverable is the working program" (Unit 1). Agile values working software but still produces necessary documentation.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Spiral Model ↔ All Models</div>
+      <div class="card-text">The Spiral is a "Meta Model" (Unit 2) — each single loop = Waterfall, it uses Prototyping, iterations support Incremental development. It encompasses the best of every other model.</div>
+    </div>
+    <div class="connection-card">
+      <div class="card-title" style="font-size:14px">Quality Focus ↔ Non-Functional Requirements</div>
+      <div class="card-text">The Quality Focus layer (Unit 1) is the foundation of SE. Non-functional requirements (Unit 3) like reliability, performance, and security are how we measure and achieve that quality.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROGRESS TRACKER ==================== -->
+<section class="section" id="tracker">
+  <span class="section-tag u1-tag" style="background:#ffffff08;border-color:#ffffff15;color:var(--txt-dim)">Progress</span>
+  <h2 class="section-title">📊 Progress Tracker</h2>
+  <p class="section-desc">Mark topics as learned. Progress is saved locally in your browser.</p>
+  
+  <div class="card" style="margin-bottom:24px">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>
+        <span style="font-family:var(--font-mono);font-size:24px;color:var(--cyan)" id="trackerPercent">0%</span>
+        <span style="color:var(--txt-dim);font-size:14px"> complete</span>
+      </div>
+      <div style="flex:1;min-width:200px;max-width:400px">
+        <div class="hero-progress-bar"><div class="hero-progress-fill" id="trackerFill" style="width:0%"></div></div>
+      </div>
+      <button class="btn btn-outline" style="padding:6px 14px;font-size:11px" onclick="resetProgress()">Reset All</button>
+    </div>
+  </div>
+
+  <div class="card-grid card-grid-3">
+    <div class="card">
+      <div class="card-title" style="color:var(--cyan)">Unit 1 — Intro to SD</div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-software" onchange="updateProgress()"><span>What is Software?</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-chars" onchange="updateProgress()"><span>Software Characteristics</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-domains" onchange="updateProgress()"><span>Application Domains</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-webapp" onchange="updateProgress()"><span>Web App Characteristics</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-layers" onchange="updateProgress()"><span>Layered Technology</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-myths" onchange="updateProgress()"><span>Software Myths</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u1-framework" onchange="updateProgress()"><span>Framework & Umbrella</span></div>
+    </div>
+    <div class="card">
+      <div class="card-title" style="color:var(--amber)">Unit 2 — Life Cycle Models</div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-sdlc" onchange="updateProgress()"><span>What is SDLC?</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-waterfall" onchange="updateProgress()"><span>Classical Waterfall</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-iterative" onchange="updateProgress()"><span>Iterative Waterfall</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-incremental" onchange="updateProgress()"><span>Incremental Model</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-prototype" onchange="updateProgress()"><span>Prototype Model</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-spiral" onchange="updateProgress()"><span>Spiral Model</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-rad" onchange="updateProgress()"><span>RAD Model</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u2-agile" onchange="updateProgress()"><span>Agile Development</span></div>
+    </div>
+    <div class="card">
+      <div class="card-title" style="color:var(--unit3-accent)">Unit 3 — Requirement Analysis</div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-concept" onchange="updateProgress()"><span>Concept of Requirement</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-gathering" onchange="updateProgress()"><span>Requirement Gathering</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-analysis" onchange="updateProgress()"><span>Requirement Analysis</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-srs" onchange="updateProgress()"><span>SRS Document</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-goodbad" onchange="updateProgress()"><span>Good vs Bad SRS</span></div>
+      <div class="progress-check"><input type="checkbox" data-topic="u3-funcnonfunc" onchange="updateProgress()"><span>Functional vs Non-Functional</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer style="text-align:center;padding:60px 20px;color:var(--txt-dim);font-size:13px;border-top:1px solid #ffffff08">
+  <div style="font-family:var(--font-mono);color:var(--cyan);margin-bottom:8px">FSD<span style="color:var(--amber)">.study</span></div>
+  <div>Fundamentals of Software Development — Sem 2 Interactive Learning Guide</div>
+  <div style="margin-top:4px">DI02016021 | Diploma Information Technology</div>
+</footer>
+
+</div><!-- end #main -->
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+// ======================== DATA ========================
+const hexData = [
+  {name:'System Software', icon:'⌨️', example:'OS, Compilers, Editors', desc:'Software that provides a platform for other software. Includes operating systems like Windows/Linux, compilers that translate code, and editors for writing code.'},
+  {name:'Application Software', icon:'🖥️', example:'MS Office, Photoshop', desc:'Software designed for end users to perform specific tasks. Examples include word processors, spreadsheets, and media players.'},
+  {name:'Engineering/Scientific', icon:'🔬', example:'CAD, MATLAB', desc:'Software used in engineering and scientific applications. Computer-Aided Design (CAD) tools, simulation software, and data analysis tools.'},
+  {name:'Embedded Software', icon:'🔌', example:'Traffic Control, Appliances', desc:'Software built into hardware devices. Controls traffic signals, home appliances, automotive systems, and medical devices. Has strict memory and performance constraints.'},
+  {name:'Web Applications', icon:'🌐', example:'Email, Online Banking', desc:'Software accessed via web browsers. Includes email clients, e-commerce platforms, social media, and online banking systems.'},
+  {name:'Product Line Software', icon:'📦', example:'Inventory Control', desc:'Software designed with reusable components to serve similar but customized needs across different customers and deployments.'},
+  {name:'AI Software', icon:'🧠', example:'Amazon Alexa, Chatbots', desc:'Software that uses artificial intelligence algorithms including machine learning, natural language processing, and pattern recognition.'}
+];
+
+const pipelineData = [
+  {title:'Communication',goal:'Understand stakeholder needs & expectations',output:'Clear, well-documented requirements',detail:'Software development starts with communication between customer and developer. Essential for ensuring everyone is aware of goals, progress, and issues.'},
+  {title:'Planning',goal:'Create a roadmap for development',output:'A well-defined software project plan',detail:'Determining scope, technical tasks, likely risks, required resources, and work schedule to estimate time.'},
+  {title:'Modeling',goal:'Create a blueprint of the system',output:'Design document — complete representation of the software',detail:'Creating models using UML, ERD, DFD to clarify requirements, design, and architecture.'},
+  {title:'Construction',goal:'Convert design into working code',output:'Functional software modules/components',detail:'Actual coding using appropriate programming language, followed by unit testing, integration testing, and acceptance testing.'},
+  {title:'Deployment',goal:'Deliver software to the customer',output:'Reliable, bug-free software ready for use',detail:'Installation, configuration, and setup. Customer evaluates and provides feedback. Changes incorporated for improvement.'},
+  {title:'Maintenance',goal:'Keep software functional and relevant',output:'Software meeting ongoing user requirements',detail:'Ongoing process of fixing bugs, making enhancements, and improving performance.'}
+];
+
+const umbrellaData = [
+  'Project Tracking & Control: Assess progress against the plan and take necessary action.',
+  'Formal Technical Review (FTR): Assess work products to uncover and remove errors early.',
+  'Software Quality Assurance (SQA): Define and conduct activities to ensure quality with predefined standards.',
+  'Software Configuration Management (SCM): Manage the effect of changes throughout development.',
+  'Work Product Preparation: Create models, documents, logs, forms, and lists.',
+  'Reusability Management: Define criteria for reuse of components like libraries, APIs, frameworks.',
+  'Measurement/Estimation: Measure every aspect — LOC, time, cost estimation.',
+  'Risk Management: Identify, analyze, and mitigate potential risks that may affect the project.'
+];
+
+const wfDetails = [
+  {title:'Feasibility Study',goal:'Determine if the system is financially and technically feasible.',activities:'Collect data (inputs, processing, outputs, constraints). Analyze for understanding, formulate solutions, examine alternatives.',output:'Feasibility Report',analogy:'Like checking if you can afford and have the skills to build a house before buying land.'},
+  {title:'Requirement Analysis & Specification',goal:'Understand exact customer requirements and document them properly.',activities:'Requirement gathering from customer. Requirement analysis to remove incompleteness/inconsistency. Organize into SRS document.',output:'SRS Document',analogy:'Like creating detailed blueprints with the homeowner before construction.'},
+  {title:'Design',goal:'Transform SRS into an implementation-ready structure.',activities:'Structured Analysis (DFD), Structured Design (Architecture + Detailed), or Object-Oriented approach (UML diagrams).',output:'Design Documents (High-level & Low-level)',analogy:'Like converting architectural blueprints into construction plans.'},
+  {title:'Coding & Unit Testing',goal:'Translate design into source code and test individual modules.',activities:'Implement each design component as a program module. Test each unit for correct working.',output:'Set of unit-tested program modules',analogy:'Like building each room of the house and inspecting it individually.'},
+  {title:'Integration & System Testing',goal:'Integrate modules and ensure the full system meets SRS requirements.',activities:'Incremental integration of modules. System testing (α, β, acceptance). Verify against SRS.',output:'Fully tested integrated system',analogy:'Like connecting all rooms, plumbing, electrical, then inspecting the entire house.'},
+  {title:'Maintenance',goal:'Keep software functional and relevant over its operational life.',activities:'Corrective (bug fixes), Perfective (improvements), Adaptive (new environments), Preventive (scheduled).',output:'Updated, maintained software',analogy:'Like ongoing home repairs, renovations, and upgrades over years.'}
+];
+
+const flashcardData = {
+  1: [
+    {q:'What are the three components of software according to Pressman?',a:'Instructions (programs), Data Structures (enable manipulation), Documents (descriptive information in hard/virtual forms)'},
+    {q:'Name the 4 layers of Software Engineering (bottom to top)',a:'Quality Focus → Process → Methods → Tools'},
+    {q:'What is the difference between "idealized" and "actual" software failure curves?',a:'Idealized: failure drops and stays flat. Actual: has spikes due to maintenance events and side effects.'},
+    {q:'How many software myths are there and by category?',a:'9 total: 3 Management + 2 Customer + 4 Developer myths'},
+    {q:'What are the 6 framework activities?',a:'Communication → Planning → Modeling → Construction → Deployment → Maintenance'}
+  ],
+  2: [
+    {q:'Who proposed the Spiral Model and when?',a:'Barry Boehm in 1988. It is a risk-driven process model.'},
+    {q:'What do radius and angular dimension represent in the Spiral Model?',a:'Radius = Cost, Angular dimension = Progress of current phase'},
+    {q:'What is "Phase Containment of Errors"?',a:'The principle of detecting errors as close to their point of introduction as possible — key concept of the Iterative Waterfall Model.'},
+    {q:'What are the 4 quadrants of the Spiral Model?',a:'Q1: Determine Objectives, Q2: Identify & Resolve Risks, Q3: Develop Next Version, Q4: Customer Evaluation'},
+    {q:'How does Agile differ from traditional models?',a:'Agile: people-oriented, flexible, short sprints, continuous customer involvement, self-organized teams, concurrent testing.'}
+  ],
+  3: [
+    {q:'What is an SRS document?',a:'Software Requirement Specification — a formal document describing WHAT the system does (not HOW). Acts as a contract between developer and customer.'},
+    {q:'Why is SRS called a "black-box specification"?',a:'Because it only describes visible external behavior (inputs/outputs), not internal details of how the system works.'},
+    {q:'Name 5 characteristics of a GOOD SRS',a:'Concise, Complete, Consistent, Verifiable, Unambiguous, Traceable, Feasible, Maintainable, Portable, User-oriented'},
+    {q:'What is the difference between functional and non-functional requirements?',a:'Functional: WHAT the system does (verbs, mandatory, function tests). Non-functional: HOW well it behaves (adjectives, desirable, quality attributes).'},
+    {q:'Name the 3 steps of Requirement Analysis',a:'1. Eliciting Requirements (extracting exact needs), 2. Analyzing Requirements (making clear/unambiguous), 3. Recording Requirements (storing as use cases/documents)'}
+  ]
+};
+
+let fcIndex = {1:0, 2:0, 3:0};
+
+// ======================== INIT ========================
+document.addEventListener('DOMContentLoaded', () => {
+  initScrollObserver();
+  initProgressBar();
+  initSidebar();
+  initBathtubCurves();
+  initBarChart();
+  initSpiral();
+  initKanban();
+  loadProgress();
+  updateFlashcard(1);
+  updateFlashcard(2);
+  updateFlashcard(3);
+});
+
+// ======================== SCROLL OBSERVER ========================
+function initScrollObserver() {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        // Animate checklist items
+        e.target.querySelectorAll('.checklist-item').forEach((item, i) => {
+          setTimeout(() => item.classList.add('visible'), i * 100);
+        });
+        // Animate cards
+        e.target.querySelectorAll('.animate-in').forEach((item, i) => {
+          setTimeout(() => item.classList.add('visible'), i * 150);
+        });
+      }
+    });
+  }, {threshold: 0.1});
+  document.querySelectorAll('.section').forEach(s => obs.observe(s));
+}
+
+// ======================== PROGRESS BAR ========================
+function initProgressBar() {
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    document.getElementById('progressBar').style.width = pct + '%';
+    updateActiveSidebar();
+  });
+}
+
+// ======================== SIDEBAR ========================
+function initSidebar() {
+  document.getElementById('hamburger').addEventListener('click', function() {
+    this.classList.toggle('open');
+    document.getElementById('sidebar').classList.toggle('open');
+  });
+}
+
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({behavior: 'smooth', block: 'start'});
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+}
+
+function updateActiveSidebar() {
+  const sections = document.querySelectorAll('.section');
+  let active = '';
+  sections.forEach(s => {
+    const rect = s.getBoundingClientRect();
+    if (rect.top < 200 && rect.bottom > 200) active = s.id;
+  });
+  document.querySelectorAll('.nav-link').forEach(l => {
+    l.classList.remove('active');
+    if (l.getAttribute('onclick')?.includes(active)) l.classList.add('active');
+  });
+}
+
+// ======================== HEX DETAILS ========================
+function showHexDetail(idx) {
+  const panel = document.getElementById('hexDetailPanel');
+  const d = hexData[idx];
+  panel.innerHTML = `<div class="card-title" style="color:var(--cyan)">${d.icon} ${d.name}</div><div class="card-text" style="margin-top:8px"><strong>Examples:</strong> ${d.example}</div><div class="card-text" style="margin-top:8px">${d.desc}</div>`;
+  panel.className = 'hex-detail active';
+}
+
+// ======================== LAYER TOGGLE ========================
+function toggleLayer(name) {
+  document.querySelectorAll('.layer-detail').forEach(d => {
+    if (d.id === 'layer-' + name) d.classList.toggle('active');
+    else d.classList.remove('active');
+  });
+}
+
+// ======================== PIPELINE DETAIL ========================
+function togglePipeDetail(el, idx) {
+  const panel = document.getElementById('pipeDetail');
+  const d = pipelineData[idx];
+  panel.innerHTML = `<div class="card-title" style="color:var(--cyan)">${d.title}</div><div class="card-text" style="margin-top:8px"><strong>Goal:</strong> ${d.goal}</div><div class="card-text"><strong>Output:</strong> ${d.output}</div><div class="card-text" style="margin-top:8px">${d.detail}</div>`;
+  panel.style.display = panel.style.display === 'block' && panel.dataset.idx == idx ? 'none' : 'block';
+  panel.dataset.idx = idx;
+}
+
+// ======================== UMBRELLA ========================
+document.querySelectorAll('.umbrella-rib').forEach(rib => {
+  rib.addEventListener('mouseenter', function() {
+    const idx = this.getAttribute('data-rib');
+    if (idx !== null) document.getElementById('umbrellaDesc').textContent = umbrellaData[idx];
+  });
+});
+
+// ======================== WATERFALL DETAIL ========================
+function toggleWfDetail(idx) {
+  const panel = document.getElementById('wfDetailPanel');
+  const d = wfDetails[idx];
+  panel.innerHTML = `<div class="card-title" style="color:var(--amber)">${d.title}</div><div class="card-text" style="margin-top:8px"><strong>Goal:</strong> ${d.goal}</div><div class="card-text"><strong>Activities:</strong> ${d.activities}</div><div class="card-text"><strong>Output:</strong> ${d.output}</div><div class="card-text" style="margin-top:8px;font-style:italic">🏠 <strong>Analogy:</strong> ${d.analogy}</div>`;
+  panel.className = panel.className.includes('active') && panel.dataset.idx == idx ? 'wf-detail' : 'wf-detail active';
+  panel.dataset.idx = idx;
+}
+
+// ======================== BATHTUB CURVES ========================
+function initBathtubCurves() {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        document.getElementById('hwCurve').style.transition = 'stroke-dashoffset 2s ease';
+        document.getElementById('hwCurve').style.strokeDashoffset = '0';
+        setTimeout(() => {
+          document.getElementById('swIdealCurve').style.transition = 'stroke-dashoffset 2s ease';
+          document.getElementById('swIdealCurve').style.strokeDashoffset = '0';
+        }, 500);
+        setTimeout(() => {
+          document.getElementById('swActualCurve').style.transition = 'stroke-dashoffset 2.5s ease';
+          document.getElementById('swActualCurve').style.strokeDashoffset = '0';
+        }, 1200);
+      }
+    });
+  }, {threshold: 0.3});
+  const svg = document.getElementById('bathtubSvg');
+  if (svg) obs.observe(svg);
+}
+
+// ======================== BAR CHART ========================
+function initBarChart() {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        document.querySelectorAll('#effortChart .bar').forEach(bar => {
+          const target = bar.getAttribute('data-target');
+          setTimeout(() => { bar.style.height = target + 'px'; }, 300);
+        });
+      }
+    });
+  }, {threshold: 0.3});
+  const chart = document.getElementById('effortChart');
+  if (chart) obs.observe(chart);
+}
+
+// ======================== SPIRAL ========================
+let spiralPhase = 0;
+function initSpiral() { drawSpiral(0); }
+function drawSpiral(phase) {
+  const path = document.getElementById('spiralPath');
+  if (!path) return;
+  let d = 'M 250,250 ';
+  const cx = 250, cy = 250;
+  const steps = phase * 120;
+  for (let i = 0; i <= steps; i++) {
+    const angle = (i / 30) * Math.PI;
+    const r = 15 + i * 0.5;
+    const x = cx + r * Math.cos(angle);
+    const y = cy + r * Math.sin(angle);
+    d += (i === 0 ? 'M ' : 'L ') + x.toFixed(1) + ' ' + y.toFixed(1) + ' ';
+  }
+  path.setAttribute('d', d);
+  document.getElementById('spiralPhase').textContent = phase;
+  document.getElementById('spiralCost').textContent = '$' + (phase * 150) + 'K';
+}
+function spiralNext() { if (spiralPhase < 3) { spiralPhase++; drawSpiral(spiralPhase); } }
+function spiralPrev() { if (spiralPhase > 0) { spiralPhase--; drawSpiral(spiralPhase); } }
+
+// ======================== PROTOTYPE CYCLE ========================
+let protoInterval = null;
+function toggleProtoCycle() {
+  const btn = document.getElementById('protoBtn');
+  if (protoInterval) {
+    clearInterval(protoInterval);
+    protoInterval = null;
+    btn.textContent = '▶ Play';
+    document.querySelectorAll('#protoCycle .proto-node').forEach(n => n.classList.remove('active'));
+    return;
+  }
+  btn.textContent = '⏸ Pause';
+  let step = 0;
+  const nodes = document.querySelectorAll('#protoCycle .proto-node');
+  protoInterval = setInterval(() => {
+    nodes.forEach(n => n.classList.remove('active'));
+    nodes[step % nodes.length].classList.add('active');
+    step++;
+  }, 1000);
+}
+
+// ======================== KANBAN ========================
+function initKanban() {
+  const cards = document.querySelectorAll('.kanban-card');
+  const cols = document.querySelectorAll('.kanban-col');
+  cards.forEach(card => {
+    card.addEventListener('dragstart', e => { e.dataTransfer.setData('text/plain', card.id); card.classList.add('dragging'); });
+    card.addEventListener('dragend', () => card.classList.remove('dragging'));
+  });
+  cols.forEach(col => {
+    col.addEventListener('dragover', e => e.preventDefault());
+    col.addEventListener('drop', e => {
+      e.preventDefault();
+      const id = e.dataTransfer.getData('text/plain');
+      const card = document.getElementById(id);
+      if (card) col.appendChild(card);
+    });
+  });
+}
+
+function autoSprint() {
+  const cards = document.querySelectorAll('#kanbanBacklog .kanban-card, #kanbanProgress .kanban-card');
+  const progress = document.getElementById('kanbanProgress');
+  const done = document.getElementById('kanbanDone');
+  const allCards = Array.from(cards);
+  
+  // Move cards from backlog to progress first, then to done
+  const backlogCards = document.querySelectorAll('#kanbanBacklog .kanban-card');
+  const progressCards = document.querySelectorAll('#kanbanProgress .kanban-card');
+  
+  progressCards.forEach((card, i) => {
+    setTimeout(() => done.appendChild(card), i * 400);
+  });
+  
+  backlogCards.forEach((card, i) => {
+    setTimeout(() => {
+      progress.appendChild(card);
+      setTimeout(() => done.appendChild(card), 1500);
+    }, (progressCards.length + i) * 800);
+  });
+}
+
+// ======================== DASHBOARD ========================
+function updateDashboard() {
+  const sliders = document.querySelectorAll('.webapp-dashboard input[type=range]');
+  const vals = Array.from(sliders).map(s => +s.value);
+  document.getElementById('availDial').textContent = vals[0] + '%';
+  document.getElementById('respDial').textContent = vals[1] + 'ms';
+  document.getElementById('loadDial').textContent = vals[2] + '%';
+  const secLabels = ['F','D','C','B','A+'];
+  document.getElementById('secDial').textContent = secLabels[vals[3]];
+  
+  const status = document.getElementById('dashStatus');
+  if (vals[0] > 90 && vals[1] < 500 && vals[2] < 70 && vals[3] > 2) {
+    status.style.background = '#00e67615'; status.style.color = 'var(--green)';
+    status.textContent = '✅ System Status: Excellent — All metrics within optimal range';
+  } else if (vals[0] > 70 && vals[1] < 1000 && vals[2] < 85) {
+    status.style.background = '#ffb30015'; status.style.color = 'var(--amber)';
+    status.textContent = '⚠️ System Status: Warning — Some metrics need attention';
+  } else {
+    status.style.background = '#ff525215'; status.style.color = 'var(--red)';
+    status.textContent = '❌ System Status: Critical — Immediate action required';
+  }
+}
+
+// ======================== ATM SIMULATOR ========================
+function startAtmFlow(type) {
+  const content = document.getElementById('atmContent');
+  const steps = type === 'withdraw' ? [
+    {label:'R 1.1: Insert Card', input:'ATM Card', output:'Prompted to enter PIN'},
+    {label:'R 1.2: Enter PIN', input:'Valid PIN', output:'Display with operations shown'},
+    {label:'R 1.3: Select Operation', input:'Withdraw option', output:'Prompted for account type'},
+    {label:'R 1.4: Select Account', input:'Savings/Current', output:'Prompted to enter amount'},
+    {label:'R 1.5: Get Amount', input:'Amount to withdraw', output:'Cash dispensed + receipt'}
+  ] : [
+    {label:'R 2.1: Insert Card', input:'ATM Card', output:'Prompted to enter PIN'},
+    {label:'R 2.2: Enter PIN', input:'Valid PIN', output:'Display with operations shown'},
+    {label:'R 2.3: Select Operation', input:'Mini Statement option', output:'Prompted for account type'},
+    {label:'R 2.4: Generate Statement', input:'Savings/Current', output:'Mini statement printed'}
+  ];
+  
+  content.innerHTML = `<div style="text-align:center;margin-bottom:12px;color:#33ff99">══ ${type === 'withdraw' ? 'WITHDRAW CASH' : 'MINI STATEMENT'} ══</div>`;
+  steps.forEach((step, i) => {
+    setTimeout(() => {
+      content.innerHTML += `<div class="atm-step"><div style="color:#33ff99;font-size:12px">${step.label}</div><div style="font-size:11px;margin-top:4px">INPUT: ${step.input}</div><div style="font-size:11px">OUTPUT: ${step.output}</div></div>`;
+    }, (i + 1) * 800);
+  });
+  setTimeout(() => {
+    content.innerHTML += `<button class="atm-btn" onclick="resetAtm()" style="margin-top:12px;text-align:center">↩ Return to Menu</button>`;
+  }, (steps.length + 1) * 800);
+}
+function resetAtm() {
+  document.getElementById('atmContent').innerHTML = `<div style="text-align:center;margin-bottom:16px">Welcome! Select operation:</div><button class="atm-btn" onclick="startAtmFlow('withdraw')">💵 Withdraw Cash</button><button class="atm-btn" onclick="startAtmFlow('statement')">🧾 Print Mini Statement</button>`;
+}
+
+// ======================== SRS WHEEL ========================
+function showSrsBubble(node, text) {
+  const bubble = document.getElementById('srsBubble');
+  bubble.textContent = text;
+  bubble.className = 'srs-bubble show';
+  setTimeout(() => bubble.className = 'srs-bubble', 4000);
+}
+
+// ======================== QUIZ ========================
+function selectOpt(el) {
+  el.parentElement.querySelectorAll('.quiz-opt').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+}
+
+function submitQuiz(containerId) {
+  const container = document.getElementById(containerId);
+  const questions = container.querySelectorAll('.quiz-q');
+  let score = 0;
+  questions.forEach(q => {
+    const correct = parseInt(q.getAttribute('data-correct'));
+    const opts = q.querySelectorAll('.quiz-opt');
+    opts.forEach((opt, i) => {
+      opt.style.pointerEvents = 'none';
+      if (i + 1 === correct) opt.classList.add('correct');
+      if (opt.classList.contains('selected') && i + 1 !== correct) opt.classList.add('wrong');
+      if (opt.classList.contains('selected') && i + 1 === correct) score++;
+    });
+  });
+  const scoreEl = container.querySelector('.quiz-score');
+  const pct = Math.round((score / questions.length) * 100);
+  scoreEl.innerHTML = `<div style="font-size:48px;font-family:var(--font-mono);color:${pct >= 60 ? 'var(--green)' : 'var(--red)'}">${score}/${questions.length}</div><div style="font-size:14px;color:var(--txt-dim);margin-top:8px">${pct >= 80 ? '🎉 Excellent!' : pct >= 60 ? '👍 Good job!' : '📖 Review the material and try again!'}</div>`;
+  scoreEl.classList.add('show');
+}
+
+// ======================== FLASHCARDS ========================
+function updateFlashcard(unit) {
+  const data = flashcardData[unit];
+  const idx = fcIndex[unit];
+  document.getElementById('fc' + unit + 'Question').textContent = data[idx].q;
+  document.getElementById('fc' + unit + 'Answer').textContent = data[idx].a;
+  document.getElementById('fc' + unit + 'Num').textContent = idx + 1;
+  document.getElementById('fc' + unit + 'Total').textContent = data.length;
+  document.getElementById('flashcard' + unit).classList.remove('flipped');
+}
+function nextFlashcard(unit) { fcIndex[unit] = (fcIndex[unit] + 1) % flashcardData[unit].length; updateFlashcard(unit); }
+function prevFlashcard(unit) { fcIndex[unit] = (fcIndex[unit] - 1 + flashcardData[unit].length) % flashcardData[unit].length; updateFlashcard(unit); }
+
+// ======================== SEARCH ========================
+function toggleSearch() {
+  const overlay = document.getElementById('searchOverlay');
+  overlay.classList.toggle('open');
+  if (overlay.classList.contains('open')) document.getElementById('searchInput').focus();
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.getElementById('searchOverlay').classList.remove('open');
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); toggleSearch(); }
+});
+
+function doSearch(query) {
+  const results = document.getElementById('searchResults');
+  if (query.length < 2) { results.innerHTML = ''; return; }
+  const sections = document.querySelectorAll('.section');
+  let html = '';
+  sections.forEach(s => {
+    const text = s.textContent;
+    const idx = text.toLowerCase().indexOf(query.toLowerCase());
+    if (idx !== -1) {
+      const snippet = text.substring(Math.max(0, idx - 40), idx + query.length + 60).trim();
+      const highlighted = snippet.replace(new RegExp(query, 'gi'), match => `<mark>${match}</mark>`);
+      const title = s.querySelector('.section-title')?.textContent || s.id;
+      html += `<div class="search-result" onclick="scrollToSection('${s.id}');toggleSearch()"><strong>${title}</strong><br><span style="font-size:12px;color:var(--txt-dim)">...${highlighted}...</span></div>`;
+    }
+  });
+  results.innerHTML = html || '<div style="color:var(--txt-dim);padding:12px;text-align:center">No results found</div>';
+}
+
+// ======================== PROGRESS TRACKER ========================
+function loadProgress() {
+  const saved = JSON.parse(localStorage.getItem('fsd_progress') || '{}');
+  document.querySelectorAll('.progress-check input').forEach(cb => {
+    const topic = cb.getAttribute('data-topic');
+    if (saved[topic]) { cb.checked = true; cb.parentElement.classList.add('learned'); }
+  });
+  updateProgress();
+}
+
+function updateProgress() {
+  const cbs = document.querySelectorAll('.progress-check input');
+  const checked = Array.from(cbs).filter(cb => cb.checked);
+  const pct = Math.round((checked.length / cbs.length) * 100);
+  
+  // Save
+  const saved = {};
+  cbs.forEach(cb => { if (cb.checked) saved[cb.getAttribute('data-topic')] = true; cb.parentElement.classList.toggle('learned', cb.checked); });
+  localStorage.setItem('fsd_progress', JSON.stringify(saved));
+  
+  // Update UI
+  document.getElementById('trackerPercent').textContent = pct + '%';
+  document.getElementById('trackerFill').style.width = pct + '%';
+  document.getElementById('heroPercent').textContent = pct;
+  document.getElementById('heroFill').style.width = pct + '%';
+}
+
+function resetProgress() {
+  localStorage.removeItem('fsd_progress');
+  document.querySelectorAll('.progress-check input').forEach(cb => { cb.checked = false; cb.parentElement.classList.remove('learned'); });
+  updateProgress();
+}
+</script>
+</body>
+</html>

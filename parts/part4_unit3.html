@@ -1,0 +1,434 @@
+
+<!-- ==================== UNIT 3 ==================== -->
+
+<!-- SECTION 3.1 — Concept of Software Requirement -->
+<section class="section" id="s3-1">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.1</span>
+  <h2 class="section-title">Concept of Software Requirement</h2>
+  <p class="section-desc">Understanding what requirements are, why they matter, and who gathers them.</p>
+  
+  <div class="card card-purple" style="margin-bottom:24px;border:2px solid #b388ff30;text-align:center">
+    <div style="font-size:12px;color:var(--unit3-accent);font-family:var(--font-mono)">📖 IEEE Definition</div>
+    <div style="font-size:18px;font-style:italic;margin-top:8px;color:var(--txt-bright)">"A condition or capability needed by a user to solve a problem or achieve an objective."</div>
+  </div>
+
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--unit3-accent)">Why We Need Requirements</h3>
+  <div class="card-grid card-grid-2" style="margin-bottom:30px">
+    <div class="card animate-in"><span style="font-size:22px">🎯</span> <strong>Features</strong> — Description of features and functionalities of the target system</div>
+    <div class="card animate-in"><span style="font-size:22px">📊</span> <strong>Expectations</strong> — Convey expectations of users from the software product</div>
+    <div class="card animate-in"><span style="font-size:22px">⚙️</span> <strong>Behavior</strong> — What the system should do and how it should behave</div>
+    <div class="card animate-in"><span style="font-size:22px">🔒</span> <strong>Constraints</strong> — What limitations and restrictions must be satisfied</div>
+  </div>
+
+  <!-- System Analyst Profile Card -->
+  <div class="card" style="border-color:#b388ff30;display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+    <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#b388ff20,#b388ff05);border:2px solid #b388ff40;display:flex;align-items:center;justify-content:center;font-size:36px;flex-shrink:0">🔍</div>
+    <div style="flex:1;min-width:200px">
+      <div class="card-title" style="color:var(--unit3-accent)">System Analyst</div>
+      <div class="card-text">The person responsible for the task of gathering and analyzing requirements. Their main job:</div>
+      <ul style="list-style:none;padding:0;margin-top:8px" class="card-text">
+        <li>📋 Collecting all information from the customer</li>
+        <li>🔬 Analyzing the collected information</li>
+        <li>🧹 Removing ambiguities and inconsistencies from customer perceptions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3.2 — Requirement Gathering -->
+<section class="section" id="s3-2">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.2</span>
+  <h2 class="section-title">Requirement Gathering</h2>
+  <p class="section-desc">The discovery phase — collecting all related information to clearly understand customer requirements.</p>
+  
+  <!-- Gathering Pipeline -->
+  <div class="pipeline" style="margin-bottom:30px">
+    <div class="pipeline-node"><div class="p-icon">🤝</div><div class="p-name">Customer Meeting</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">📊</div><div class="p-name">Market Research</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node"><div class="p-icon">📄</div><div class="p-name">Analyze Docs</div></div>
+    <div class="pipeline-arrow">→</div>
+    <div class="pipeline-node" style="border-color:var(--unit3-accent)"><div class="p-icon">📋</div><div class="p-name">Requirement Output</div></div>
+  </div>
+
+  <div class="card" style="border-left:4px solid var(--unit3-accent);margin-bottom:30px">
+    <div class="card-title" style="color:var(--unit3-accent)">🎯 Goal</div>
+    <div class="card-text">To collect all related information from the customer regarding the product to be developed — removing incompleteness and inconsistencies. This is the base for the whole development effort.</div>
+  </div>
+
+  <!-- 13 Gathering Techniques -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--unit3-accent)">📚 13 Gathering Techniques</h3>
+  <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px" id="gatheringTechniques">
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🎤</div><strong>Interview</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Most effective technique. Analyst talks directly to end users and clients to collect project-related information.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">📝</div><strong>Survey/Questionnaire</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Effective for collecting info from a large scale of stakeholders within a short time. Drafted questionnaire taken as survey.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">💡</div><strong>Brainstorming</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Group creativity technique to generate multiple ideas. Great starting point. Notes taken during sessions, then good ideas analyzed in detail.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🔍</div><strong>Observation</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Observing users in their natural environment to see how they use a product and what difficulties they face. Documents findings.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🔗</div><strong>Interface Analysis</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Understands all interactions between your system and anything else. Not just UI — discovers unexpected requirements no single stakeholder would know.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">📋</div><strong>Task Analysis</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Understanding the user's tasks thoroughly enough to design a system that effectively supports users in doing those tasks.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">📜</div><strong>Form Analysis</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Effective when automating an existing manual system. Analyst studies existing paper forms to understand data flow and structure.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">👥</div><strong>Group Discussion</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Collaborative meeting where stakeholders share ideas, expectations, and feedback about project requirements.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🏗️</div><strong>Prototyping</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Build mock-up → show to client → get feedback → modify → repeat until user satisfaction. A modern technique for gathering requirements.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">📄</div><strong>Document Analysis</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Analyzing existing documentation to identify relevant information and understand the current situation. Helps formulate questions for further gathering.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🎭</div><strong>Use Cases</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Describes how the system is used in different situations. Helps understand user-system interactions and identify functional requirements.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">🎪</div><strong>Role-play</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">People take roles of different user types. Having roles interact helps examine requirements from different perspectives and generates new ideas.</div>
+      </div>
+    </div>
+    <div class="flip-card" onclick="this.classList.toggle('flipped')" style="min-height:140px">
+      <div class="flip-inner" style="min-height:140px">
+        <div class="flip-front" style="font-size:13px;min-height:140px"><div style="font-size:24px;margin-bottom:6px">⚙️</div><strong>Reverse Engineering</strong><div class="flip-hint">Flip ↻</div></div>
+        <div class="flip-back" style="font-size:12px;min-height:140px">Helpful when documentation is lacking. Analyzes existing software to identify what a system does, then documents findings.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3.3 — Requirement Analysis -->
+<section class="section" id="s3-3">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.3</span>
+  <h2 class="section-title">Requirement Analysis</h2>
+  <p class="section-desc">The process of studying, refining, and clearly understanding requirements to assess feasibility, completeness, and consistency.</p>
+
+  <!-- 3-Step Flowchart -->
+  <div class="pipeline" style="margin-bottom:30px">
+    <div class="pipeline-node" style="border-color:#b388ff40">
+      <div class="p-icon">🔎</div>
+      <div class="p-name">Eliciting</div>
+      <div class="p-desc">Extracting exact needs via communication</div>
+    </div>
+    <div class="pipeline-arrow" style="color:var(--unit3-accent)">→</div>
+    <div class="pipeline-node" style="border-color:#b388ff40">
+      <div class="p-icon">🔬</div>
+      <div class="p-name">Analyzing</div>
+      <div class="p-desc">Making requirements clear & unambiguous</div>
+    </div>
+    <div class="pipeline-arrow" style="color:var(--unit3-accent)">→</div>
+    <div class="pipeline-node" style="border-color:#b388ff40">
+      <div class="p-icon">📝</div>
+      <div class="p-name">Recording</div>
+      <div class="p-desc">Storing as use cases, specs, documents</div>
+    </div>
+  </div>
+
+  <!-- Problem Resolution -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--unit3-accent)">⚠️ Problem Resolution</h3>
+  <div class="card-grid card-grid-3">
+    <div class="card" style="cursor:pointer;border-left:3px solid var(--amber)" onclick="this.querySelector('.resolve-check').style.display='inline';this.style.borderColor='var(--green)';this.style.opacity='.7'">
+      <div style="font-size:24px;margin-bottom:8px">🔶</div>
+      <div class="card-title">Anomaly (Ambiguity)</div>
+      <div class="card-text">Requirement has multiple interpretations or unclear meaning</div>
+      <div style="margin-top:12px"><span class="resolve-check" style="display:none;color:var(--green);font-size:20px">✅ Resolved</span><span style="font-size:12px;color:var(--unit3-accent)">Click to resolve</span></div>
+    </div>
+    <div class="card" style="cursor:pointer;border-left:3px solid var(--red)" onclick="this.querySelector('.resolve-check').style.display='inline';this.style.borderColor='var(--green)';this.style.opacity='.7'">
+      <div style="font-size:24px;margin-bottom:8px">🔴</div>
+      <div class="card-title">Inconsistency (Contradiction)</div>
+      <div class="card-text">Requirements conflict with one another</div>
+      <div style="margin-top:12px"><span class="resolve-check" style="display:none;color:var(--green);font-size:20px">✅ Resolved</span><span style="font-size:12px;color:var(--unit3-accent)">Click to resolve</span></div>
+    </div>
+    <div class="card" style="cursor:pointer;border-left:3px solid var(--purple)" onclick="this.querySelector('.resolve-check').style.display='inline';this.style.borderColor='var(--green)';this.style.opacity='.7'">
+      <div style="font-size:24px;margin-bottom:8px">🟣</div>
+      <div class="card-title">Incompleteness</div>
+      <div class="card-text">Some requirements have been overlooked</div>
+      <div style="margin-top:12px"><span class="resolve-check" style="display:none;color:var(--green);font-size:20px">✅ Resolved</span><span style="font-size:12px;color:var(--unit3-accent)">Click to resolve</span></div>
+    </div>
+  </div>
+
+  <!-- Analyst's Questions -->
+  <div class="card" style="margin-top:24px;border-color:#b388ff20">
+    <div class="card-title" style="color:var(--unit3-accent)">📋 Analyst's Question Checklist</div>
+    <div style="margin-top:12px" class="card-text">
+      <div style="padding:6px 0">☑️ What is the problem?</div>
+      <div style="padding:6px 0">☑️ What are the inputs and outputs?</div>
+      <div style="padding:6px 0">☑️ What is important to solve?</div>
+      <div style="padding:6px 0">☑️ What are the complexities?</div>
+      <div style="padding:6px 0">☑️ What are the solutions?</div>
+    </div>
+    <div class="card-text" style="margin-top:12px;font-style:italic;font-size:12px">Requirements should be: specific, measurable, timely, achievable, and realistic.</div>
+  </div>
+</section>
+
+<!-- SECTION 3.4 — Software Requirement Specification (SRS) -->
+<section class="section" id="s3-4">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.4</span>
+  <h2 class="section-title">Software Requirement Specification (SRS)</h2>
+  <p class="section-desc">The formal document describing WHAT the system does, not HOW — serving as a contract between developer and customer.</p>
+
+  <!-- Black Box Concept -->
+  <div class="card" style="padding:30px;text-align:center;margin-bottom:24px">
+    <div class="card-title" style="margin-bottom:20px">📦 The "Black-Box" Concept</div>
+    <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap">
+      <div style="padding:16px 20px;background:#b388ff15;border:1px solid #b388ff30;border-radius:10px;min-width:140px">
+        <div style="font-size:24px">💭</div>
+        <div style="font-size:13px;color:var(--txt-bright)">Customer Ideas</div>
+        <div style="font-size:11px;color:var(--txt-dim)">(Inputs)</div>
+      </div>
+      <div style="font-size:24px;color:var(--unit3-accent)">→</div>
+      <div style="padding:20px;background:var(--bg);border:3px solid var(--unit3-accent);border-radius:12px;min-width:180px;box-shadow:var(--unit3-glow)">
+        <div style="font-size:28px">📋</div>
+        <div style="font-size:14px;font-weight:700;color:var(--unit3-accent)">SRS Document</div>
+        <div style="font-size:11px;color:var(--txt-dim);margin-top:4px">Describes WHAT, not HOW</div>
+      </div>
+      <div style="font-size:24px;color:var(--unit3-accent)">→</div>
+      <div style="padding:16px 20px;background:#00e67615;border:1px solid #00e67630;border-radius:10px;min-width:140px">
+        <div style="font-size:24px">📄</div>
+        <div style="font-size:13px;color:var(--txt-bright)">Formal Document</div>
+        <div style="font-size:11px;color:var(--txt-dim)">(Output)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features/Importance -->
+  <div class="card-grid card-grid-2" style="margin-bottom:30px">
+    <div class="card"><span style="color:var(--green)">✅</span> Provides foundation for the entire SDLC</div>
+    <div class="card"><span style="color:var(--green)">✅</span> Enhances communication — requirements in natural language</div>
+    <div class="card"><span style="color:var(--green)">✅</span> Enables project planning, verification & validation</div>
+    <div class="card"><span style="color:var(--green)">✅</span> High quality SRS reduces development cost & time</div>
+    <div class="card"><span style="color:var(--green)">✅</span> Speeds up testing — reference for creating test cases</div>
+    <div class="card"><span style="color:var(--green)">✅</span> Useful during maintenance phase as reference</div>
+  </div>
+
+  <!-- Users of SRS Wheel -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--unit3-accent)">👥 Users of SRS</h3>
+  <div class="srs-wheel" id="srsWheel">
+    <div class="srs-center">📋<br>SRS</div>
+    <div class="srs-node" style="top:5%;left:50%;transform:translateX(-50%)" onclick="showSrsBubble(this,'Customers understand what they\'re expected to get from the system.')">🧑‍💼<br>Customers</div>
+    <div class="srs-node" style="top:22%;right:3%" onclick="showSrsBubble(this,'Project Managers estimate and plan the project to deliver the system.')">📊<br>PM</div>
+    <div class="srs-node" style="top:55%;right:0%" onclick="showSrsBubble(this,'Developers use it as a blueprint for coding. Understanding functional & non-functional requirements.')">👨‍💻<br>Developers</div>
+    <div class="srs-node" style="bottom:5%;right:20%" onclick="showSrsBubble(this,'Testers develop test cases and testing strategies based on SRS requirements.')">🧪<br>Testers</div>
+    <div class="srs-node" style="bottom:5%;left:20%" onclick="showSrsBubble(this,'UI/UX Designers understand user requirements and design proper interfaces.')">🎨<br>UI/UX</div>
+    <div class="srs-node" style="top:55%;left:0%" onclick="showSrsBubble(this,'Operations & Maintenance teams understand constraints and troubleshoot post-deployment.')">🔧<br>Ops</div>
+    <div class="srs-node" style="top:22%;left:3%" onclick="showSrsBubble(this,'Trainers prepare training material for end users based on system specifications.')">📚<br>Trainers</div>
+    <div class="srs-bubble" id="srsBubble"></div>
+  </div>
+</section>
+
+<!-- SECTION 3.5 — Good vs. Bad SRS Characteristics -->
+<section class="section" id="s3-5">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.5</span>
+  <h2 class="section-title">Characteristics of an SRS (Good vs. Bad)</h2>
+
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--green)">✅ Good SRS Characteristics</h3>
+  <div class="badge-grid">
+    <div class="badge badge-good">Concise<div class="badge-tooltip">Brief and to-the-point information; no excessive detail about the system.</div></div>
+    <div class="badge badge-good">Complete<div class="badge-tooltip">Covers all functional, non-functional, and performance requirements plus constraints and assumptions.</div></div>
+    <div class="badge badge-good">Consistent<div class="badge-tooltip">Requirements do not conflict with one another throughout the project.</div></div>
+    <div class="badge badge-good">Conceptual Integrity<div class="badge-tooltip">Clearly provides concepts of the system that can be read easily.</div></div>
+    <div class="badge badge-good">Structured<div class="badge-tooltip">Well structured for easy understanding and implementation.</div></div>
+    <div class="badge badge-good">Feasible<div class="badge-tooltip">Requirements are realistic and achievable within time, budget, and technology constraints.</div></div>
+    <div class="badge badge-good">Black Box View<div class="badge-tooltip">Only describes WHAT the system does, not HOW it does it.</div></div>
+    <div class="badge badge-good">Verifiable<div class="badge-tooltip">Each requirement can be tested or verified through inspection or demonstration.</div></div>
+    <div class="badge badge-good">Adaptable<div class="badge-tooltip">Adaptable from both the client's and developer's perspectives.</div></div>
+    <div class="badge badge-good">Maintainable<div class="badge-tooltip">Can be maintained so future changes can be made easily.</div></div>
+    <div class="badge badge-good">Modifiable<div class="badge-tooltip">Structured and formatted to allow easy updates or changes.</div></div>
+    <div class="badge badge-good">Portable<div class="badge-tooltip">Contents can be reused for similar types of developments.</div></div>
+    <div class="badge badge-good">User-Oriented<div class="badge-tooltip">Focuses on user's needs and goals, avoiding unnecessary technical jargon.</div></div>
+    <div class="badge badge-good">Unambiguous<div class="badge-tooltip">Requirements are clear and precise, avoiding multiple interpretations.</div></div>
+    <div class="badge badge-good">Traceable<div class="badge-tooltip">Each requirement can be traced to its origin and tracked through design, implementation, and testing.</div></div>
+    <div class="badge badge-good">Prioritized<div class="badge-tooltip">Clearly distinguishes between essential, desirable, and optional requirements.</div></div>
+  </div>
+
+  <h3 style="font-size:16px;margin:30px 0 16px;color:var(--red)">🚩 Bad SRS Characteristics</h3>
+  <div class="card-grid card-grid-3" style="margin-bottom:20px">
+    <div class="card" style="border-left:3px solid var(--red)"><div style="font-size:20px">🚩</div><div class="card-title" style="color:var(--red)">Over Specification</div><div class="card-text">Focusing on 'how' instead of 'what'. Restricts designer's freedom.</div></div>
+    <div class="card" style="border-left:3px solid var(--red)"><div style="font-size:20px">🚩</div><div class="card-title" style="color:var(--red)">Forward References</div><div class="card-text">Referring to aspects to be defined much later — reduces readability.</div></div>
+    <div class="card" style="border-left:3px solid var(--red)"><div style="font-size:20px">🚩</div><div class="card-title" style="color:var(--red)">Wishful Thinking</div><div class="card-text">Including aspects that would be difficult or impossible to implement.</div></div>
+    <div class="card" style="border-left:3px solid var(--red)"><div style="font-size:20px">🚩</div><div class="card-title" style="color:var(--red)">Lack of Clarity</div><div class="card-text">SRS is vague or too technical, making it hard for team to understand.</div></div>
+    <div class="card" style="border-left:3px solid var(--red)"><div style="font-size:20px">🚩</div><div class="card-title" style="color:var(--red)">Non-Verifiable</div><div class="card-text">Requirements that cannot be tested or measured.</div></div>
+  </div>
+</section>
+
+<!-- SECTION 3.6 — Functional vs. Non-Functional Requirements -->
+<section class="section" id="s3-6">
+  <span class="section-tag u3-tag">Unit 3 · Section 3.6</span>
+  <h2 class="section-title">Functional vs. Non-Functional Requirements</h2>
+
+  <!-- Split Screen Definition -->
+  <div class="split-screen" style="margin-bottom:30px">
+    <div class="split-left">
+      <div style="font-size:24px;margin-bottom:8px">⚙️</div>
+      <div class="card-title" style="color:#448aff">Functional Requirements</div>
+      <div class="card-text" style="margin-top:8px">Define the <strong>functions</strong> of the software — what the system should <strong>do</strong>. Core services, features. Described as inputs → process → outputs. Must start with a <strong>verb</strong>. Captured in use cases.</div>
+    </div>
+    <div class="split-right">
+      <div style="font-size:24px;margin-bottom:8px">📏</div>
+      <div class="card-title" style="color:var(--unit3-accent)">Non-Functional Requirements</div>
+      <div class="card-text" style="margin-top:8px">Define <strong>constraints</strong> and quality attributes — how well the system behaves. Measurable, realistic, relevant, and testable. Also called "quality attributes".</div>
+    </div>
+  </div>
+
+  <!-- ATM Functional Simulator -->
+  <h3 style="font-size:16px;margin-bottom:16px;color:var(--unit3-accent)">🏧 ATM Functional Simulator</h3>
+  <div class="atm-screen" id="atmScreen">
+    <div class="atm-title">═══ ATM SYSTEM ═══</div>
+    <div id="atmContent">
+      <div style="text-align:center;margin-bottom:16px">Welcome! Select operation:</div>
+      <button class="atm-btn" onclick="startAtmFlow('withdraw')">💵 Withdraw Cash</button>
+      <button class="atm-btn" onclick="startAtmFlow('statement')">🧾 Print Mini Statement</button>
+    </div>
+  </div>
+
+  <!-- Non-Functional Attributes Dashboard -->
+  <h3 style="font-size:16px;margin:30px 0 16px;color:var(--unit3-accent)">📊 Non-Functional Attributes Dashboard</h3>
+  <div class="card-grid card-grid-3">
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">🛡️</div><div class="card-title">Reliability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--green);margin:8px 0">99.9%</div><div class="card-text">Uptime guarantee</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">⚡</div><div class="card-title">Performance</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--cyan);margin:8px 0">1,000 tx/s</div><div class="card-text">Transactions per second</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">🔒</div><div class="card-title">Security</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--amber);margin:8px 0">Protected</div><div class="card-text">Unauthorized access prevented</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">🌐</div><div class="card-title">Portability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--purple);margin:8px 0">Multi-OS</div><div class="card-text">Runs on various platforms</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">📈</div><div class="card-title">Scalability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--green);margin:8px 0">1,000+</div><div class="card-text">Concurrent users</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">⏰</div><div class="card-title">Availability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--cyan);margin:8px 0">24/7</div><div class="card-text">Except scheduled maintenance</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">🔧</div><div class="card-title">Maintainability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--amber);margin:8px 0">Clear Docs</div><div class="card-text">For all APIs</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">🤝</div><div class="card-title">Interoperability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--purple);margin:8px 0">3rd Party</div><div class="card-text">PayPal integration</div></div>
+    <div class="card" style="text-align:center"><div style="font-size:28px;margin-bottom:8px">👆</div><div class="card-title">Usability</div><div style="font-family:var(--font-mono);font-size:20px;color:var(--green);margin:8px 0">Easy</div><div class="card-text">For all users to operate</div></div>
+  </div>
+
+  <!-- Comparison Table -->
+  <h3 style="font-size:16px;margin:30px 0 16px;color:var(--unit3-accent)">⚔️ Functional vs Non-Functional</h3>
+  <table class="comp-table">
+    <thead><tr><th>Aspect</th><th style="color:#448aff">Functional</th><th style="color:var(--unit3-accent)">Non-Functional</th></tr></thead>
+    <tbody>
+      <tr><td>Describes</td><td class="cell-func">What the system should do</td><td class="cell-nonfunc">How the system should behave</td></tr>
+      <tr><td>Focus</td><td class="cell-func">Features, functionality, usage</td><td class="cell-nonfunc">Quality factors, attributes</td></tr>
+      <tr><td>Actions</td><td class="cell-func">Actions the work is concerned with</td><td class="cell-nonfunc">Experience of the user</td></tr>
+      <tr><td>Orientation</td><td class="cell-func">User requirements</td><td class="cell-nonfunc">User expectations</td></tr>
+      <tr><td>Necessity</td><td class="cell-func">Mandatory</td><td class="cell-nonfunc">Not mandatory but desirable</td></tr>
+      <tr><td>Characterized by</td><td class="cell-func">Verbs (actions)</td><td class="cell-nonfunc">Adjectives (qualities)</td></tr>
+      <tr><td>Related to</td><td class="cell-func">User and business needs</td><td class="cell-nonfunc">Satisfaction, performance, reliability</td></tr>
+      <tr><td>Measured by</td><td class="cell-func">Function tests</td><td class="cell-nonfunc">Experience & metrics</td></tr>
+      <tr><td>Dependency</td><td class="cell-func">Can exist independently</td><td class="cell-nonfunc">Dependent on functional requirements</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- UNIT 3 QUIZ -->
+<section class="section" id="quiz3">
+  <span class="section-tag u3-tag">Unit 3 · Assessment</span>
+  <h2 class="section-title">Unit 3 Quiz &amp; Flashcards</h2>
+  
+  <div class="quiz-container" id="quiz3Container">
+    <div class="quiz-q" data-correct="3">
+      <div class="quiz-q-text">1. SRS is known as a "black-box specification" because:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) It is written on black paper</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) It contains only code</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) It describes WHAT, not HOW the system works</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) It is encrypted for security</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">2. Functional requirements must start with a:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Noun</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Verb</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Adjective</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Number</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="1">
+      <div class="quiz-q-text">3. Non-functional requirements are also called:</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Quality attributes</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) User stories</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Business rules</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Test cases</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="4">
+      <div class="quiz-q-text">4. Which is a BAD characteristic of an SRS?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Verifiable</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) Consistent</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Unambiguous</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Over specification (focusing on 'how')</div>
+      </div>
+    </div>
+    <div class="quiz-q" data-correct="2">
+      <div class="quiz-q-text">5. Who is responsible for gathering and analyzing requirements?</div>
+      <div class="quiz-options">
+        <div class="quiz-opt" onclick="selectOpt(this)">A) Project Manager</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">B) System Analyst</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">C) Software Developer</div>
+        <div class="quiz-opt" onclick="selectOpt(this)">D) Quality Tester</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" style="margin-top:16px" onclick="submitQuiz('quiz3Container')">Submit Quiz</button>
+    <div class="quiz-score" id="quiz3Score"></div>
+  </div>
+
+  <h3 style="margin-top:40px;font-size:16px;color:var(--unit3-accent)">📇 Flashcards</h3>
+  <div class="flashcard-container">
+    <div class="flashcard" id="flashcard3" onclick="this.classList.toggle('flipped')">
+      <div class="flashcard-inner">
+        <div class="flashcard-front" style="border-color:var(--unit3-accent)">
+          <div style="font-size:11px;color:var(--txt-dim);margin-bottom:12px">FLASHCARD <span id="fc3Num">1</span> / <span id="fc3Total">5</span></div>
+          <div id="fc3Question" style="font-family:var(--font-mono);font-size:16px;color:var(--txt-bright)"></div>
+          <div style="font-size:11px;color:var(--txt-dim);margin-top:20px">Click to reveal answer</div>
+        </div>
+        <div class="flashcard-back">
+          <div id="fc3Answer" style="font-size:15px;color:var(--txt)"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="flashcard-nav">
+    <button class="btn btn-outline" onclick="prevFlashcard(3)">← Previous</button>
+    <button class="btn btn-primary" onclick="nextFlashcard(3)">Next →</button>
+  </div>
+</section>
